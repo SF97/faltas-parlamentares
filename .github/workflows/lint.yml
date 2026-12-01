@@ -24,8 +24,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      - uses: ./.github/actions/read-mise-version
+        id: mise-version
+
       - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
         with:
+          version: ${{ steps.mise-version.outputs.version }}
           cache: ${{ !env.ACT }}
           # Tasks activate their tools; avoid shadowing act's Node with an inactive shim.
           add_shims_to_path: false

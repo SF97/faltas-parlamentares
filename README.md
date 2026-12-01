@@ -16,6 +16,8 @@ Os dados vêm das páginas oficiais de [presenças em reuniões plenárias](http
 
 ## Desenvolvimento
 
+A versão em `min_version` no ficheiro `mise.toml` é o mínimo para uso local e a versão instalada pelo GitHub Actions.
+
 Com [mise](https://mise.jdx.dev/), a partir da raiz do repositório:
 
 ```bash

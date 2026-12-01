@@ -1,0 +1,30 @@
+name: Read mise version
+description: Read the required mise version from the repository configuration
+
+outputs:
+  version:
+    description: Minimum mise version declared in mise.toml
+    value: ${{ steps.config.outputs.version }}
+
+runs:
+  using: composite
+  steps:
+    - id: config
+      shell: bash
+      run: |
+        python3 - <<'PY'
+        import os
+        import re
+        import tomllib
+        from pathlib import Path
+
+        config_path = Path(os.environ["GITHUB_WORKSPACE"]) / "mise.toml"
+        with config_path.open("rb") as config:
+            version = tomllib.load(config).get("min_version")
+
+        if not isinstance(version, str) or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
+            raise SystemExit("Set min_version to a stable mise version in mise.toml.")
+
+        with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as output:
+            print(f"version={version}", file=output)
+        PY
