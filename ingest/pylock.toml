@@ -86,28 +86,28 @@ sha256 = "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
 
 [[packages]]
 name = "lxml"
-version = "6.1.3"
+version = "6.2.0"
 
 [[packages.wheels]]
-name = "lxml-6.1.3-cp315-cp315-macosx_10_15_universal2.whl"
-url = "https://files.pythonhosted.org/packages/e1/8e/4614fcd65496054cfb7172662f3576a59200278739506433b8c241ea422a/lxml-6.1.3-cp315-cp315-macosx_10_15_universal2.whl"
+name = "lxml-6.2.0-cp315-cp315-macosx_10_15_universal2.whl"
+url = "https://files.pythonhosted.org/packages/fa/dc/28bf654c4acfa6c461a1c4920e52075099c46ea70266e1de6f76cdf4dd71/lxml-6.2.0-cp315-cp315-macosx_10_15_universal2.whl"
 
 [packages.wheels.hashes]
-sha256 = "6ea2f13dce778ca072ccee598bca46a092ce192e8fd907b6c1f0e52c800529a0"
+sha256 = "2c3b4b5d720196cf161cbbfc4be3deabb426e1b0eae9233c961bac6d0569fa7d"
 
 [[packages.wheels]]
-name = "lxml-6.1.3-cp315-cp315-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl"
-url = "https://files.pythonhosted.org/packages/52/09/0b30084e9eb1c546a4be3d9c56df70058d116b1a320400a59b0f7da87bf0/lxml-6.1.3-cp315-cp315-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl"
+name = "lxml-6.2.0-cp315-cp315-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl"
+url = "https://files.pythonhosted.org/packages/6f/16/b1e2b04904e7d27e580d0bbbe317ffb814a5c88b4fb4660be2c8a58ea7d0/lxml-6.2.0-cp315-cp315-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl"
 
 [packages.wheels.hashes]
-sha256 = "2e01125896585139453cab8cb235893644d8815d7509520da95ae3ee8d1c1f79"
+sha256 = "8b9e80b51a2808772444e1b6bee2a001e16b3003af2f57ecdaf2a445ee069220"
 
 [[packages.wheels]]
-name = "lxml-6.1.3-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
-url = "https://files.pythonhosted.org/packages/70/c5/b71ffb289b15e2642e2a3cf6d468c44da39ea119061a99e5b05e3d10f217/lxml-6.1.3-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
+name = "lxml-6.2.0-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
+url = "https://files.pythonhosted.org/packages/a5/4f/8375f6eb85f1410fd60502fbdd27129b0c52693e701966b8c5b09d689661/lxml-6.2.0-cp315-cp315-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl"
 
 [packages.wheels.hashes]
-sha256 = "73fc05988ed20809450474ba760a87c8ad4e455fc09783c02195e56ec634b41a"
+sha256 = "b8e4f29a301d1e24444e7c62703e10633ce06cb3892354ca9cfd45b089cd758a"
 
 [[packages]]
 name = "pydantic"
@@ -195,7 +195,7 @@ sha256 = "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
 [tool.pnpm]
 requirements = [
     "httpx==0.28.1",
-    "lxml==6.1.3",
+    "lxml==6.2.0",
     "pydantic==2.14.4",
     "ruff==0.17.6",
 ]
