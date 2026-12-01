@@ -25,3 +25,7 @@ updates:
       day: "monday"
       time: "07:00"
       timezone: "Europe/Lisbon"
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action/*"
