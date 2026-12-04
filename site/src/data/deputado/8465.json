@@ -5,6 +5,13 @@
   "nome": "Eliseu Neves",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -944,10 +951,10 @@
     }
   ],
   "totais": {
-    "AMP": 1,
+    "AMP": 2,
     "FJ": 5,
     "P": 127,
     "PNO": 1
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

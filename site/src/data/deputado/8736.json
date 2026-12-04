@@ -5,6 +5,13 @@
   "nome": "Bernardo Pessanha",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -946,7 +953,7 @@
   "totais": {
     "AMP": 11,
     "FJ": 11,
-    "P": 112
+    "P": 113
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

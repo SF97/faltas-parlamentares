@@ -24,6 +24,13 @@
   "nome": "João Pinho de Almeida",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Doença",
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -964,8 +971,8 @@
   ],
   "totais": {
     "AMP": 1,
-    "FJ": 5,
+    "FJ": 6,
     "P": 128
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

@@ -5,6 +5,13 @@
   "nome": "Tiago Barbosa Ribeiro",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -20,8 +27,8 @@
     },
     {
       "data": "2026-11-23",
-      "estado": "F",
-      "estado_label": "Falta",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
       "reuniao_bid": 387369
     },
@@ -944,8 +951,7 @@
     }
   ],
   "totais": {
-    "F": 1,
-    "P": 133
+    "P": 135
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

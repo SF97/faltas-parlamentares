@@ -30,6 +30,13 @@
   "nome": "Miguel Rangel",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -381,9 +388,9 @@
     },
     {
       "data": "2026-04-30",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 376476
     },
     {
@@ -409,9 +416,9 @@
     },
     {
       "data": "2026-04-23",
-      "estado": "F",
-      "estado_label": "Falta",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 376279
     },
     {
@@ -815,10 +822,8 @@
     }
   ],
   "totais": {
-    "F": 1,
-    "FJ": 8,
-    "FQV": 1,
-    "P": 102
+    "FJ": 10,
+    "P": 103
   },
-  "total_reunioes": 112
+  "total_reunioes": 113
 }

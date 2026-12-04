@@ -5,6 +5,13 @@
   "nome": "Marco Claudino",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -944,8 +951,9 @@
     }
   ],
   "totais": {
+    "AMP": 1,
     "FJ": 1,
     "P": 133
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

@@ -5,6 +5,13 @@
   "nome": "Pedro Coelho",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -945,7 +952,7 @@
   ],
   "totais": {
     "AMP": 4,
-    "P": 130
+    "P": 131
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

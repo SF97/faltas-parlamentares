@@ -12,6 +12,13 @@
   "nome": "Vítor Guerreiro",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -539,7 +546,7 @@
   ],
   "totais": {
     "FJ": 3,
-    "P": 72
+    "P": 73
   },
-  "total_reunioes": 75
+  "total_reunioes": 76
 }

@@ -18,6 +18,13 @@
   "nome": "Miguel Matos",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -33,8 +40,8 @@
     },
     {
       "data": "2026-11-23",
-      "estado": "F",
-      "estado_label": "Falta",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
       "reuniao_bid": 387369
     },
@@ -909,10 +916,9 @@
   ],
   "totais": {
     "AMP": 4,
-    "F": 1,
     "FJ": 13,
-    "P": 107,
+    "P": 109,
     "PNO": 2
   },
-  "total_reunioes": 127
+  "total_reunioes": 128
 }

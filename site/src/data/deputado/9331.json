@@ -5,6 +5,13 @@
   "nome": "Frederico Francisco",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "FQV",
+      "estado_label": "Falta ao Quórum de Votação",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "FJ",
       "estado_label": "Falta Justificada (FJ)",
@@ -946,7 +953,8 @@
   "totais": {
     "F": 1,
     "FJ": 5,
+    "FQV": 1,
     "P": 128
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

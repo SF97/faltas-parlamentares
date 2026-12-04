@@ -24,6 +24,13 @@
   "nome": "Fabian Figueiredo",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -613,7 +620,7 @@
     }
   ],
   "totais": {
-    "P": 84
+    "P": 85
   },
-  "total_reunioes": 84
+  "total_reunioes": 85
 }

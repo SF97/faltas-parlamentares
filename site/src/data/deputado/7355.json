@@ -5,6 +5,13 @@
   "nome": "Patrícia Carvalho",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Motivo justificado",
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -944,8 +951,8 @@
     }
   ],
   "totais": {
-    "FJ": 8,
+    "FJ": 9,
     "P": 126
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

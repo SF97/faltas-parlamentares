@@ -24,10 +24,17 @@
   "nome": "Paulo Edson Cunha",
   "sessoes": [
     {
-      "data": "2026-11-25",
-      "estado": "F",
-      "estado_label": "Falta",
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
+      "data": "2026-11-25",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387371
     },
     {
@@ -964,8 +971,8 @@
   ],
   "totais": {
     "AMP": 3,
-    "F": 1,
-    "P": 130
+    "FJ": 1,
+    "P": 131
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

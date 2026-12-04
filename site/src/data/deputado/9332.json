@@ -5,6 +5,13 @@
   "nome": "Eva Cruzeiro",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Assistência à família",
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -945,8 +952,8 @@
   ],
   "totais": {
     "AMP": 2,
-    "FJ": 17,
+    "FJ": 18,
     "P": 115
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

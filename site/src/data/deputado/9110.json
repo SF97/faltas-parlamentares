@@ -18,6 +18,13 @@
   "nome": "Leandro Ferreira Luís",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-10-21",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -728,7 +735,7 @@
   "totais": {
     "AMP": 1,
     "FJ": 5,
-    "P": 95
+    "P": 96
   },
-  "total_reunioes": 101
+  "total_reunioes": 102
 }

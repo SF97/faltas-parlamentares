@@ -18,6 +18,13 @@
   "nome": "Pedro dos Santos Frazão",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -959,8 +966,8 @@
   "totais": {
     "AMP": 2,
     "FJ": 19,
-    "P": 109,
+    "P": 110,
     "PNO": 4
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

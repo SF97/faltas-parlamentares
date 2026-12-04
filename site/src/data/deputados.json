@@ -8,8 +8,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Andreia Neto",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 6870,
@@ -20,8 +20,8 @@
     "gp": "PS",
     "missao_parlamentar": 2,
     "nome": "Marina Gonçalves",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 6937,
@@ -32,8 +32,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Alberto Machado",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 817,
@@ -42,10 +42,10 @@
     "faltas_justificadas": 11,
     "faltas_nao_classificadas": 1,
     "gp": "PCP",
-    "missao_parlamentar": 4,
+    "missao_parlamentar": 5,
     "nome": "Alfredo Maia",
     "presencas": 116,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 4197,
@@ -56,8 +56,8 @@
     "gp": "PCP",
     "missao_parlamentar": 3,
     "nome": "Paula Santos",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 8719,
@@ -68,8 +68,8 @@
     "gp": "PCP",
     "missao_parlamentar": 0,
     "nome": "Paulo Raimundo",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 7489,
@@ -80,8 +80,8 @@
     "gp": "PSD",
     "missao_parlamentar": 3,
     "nome": "Adriana Rodrigues",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 9194,
@@ -92,8 +92,8 @@
     "gp": "PS",
     "missao_parlamentar": 2,
     "nome": "Aida Carvalho",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 5993,
@@ -104,8 +104,8 @@
     "gp": "PSD",
     "missao_parlamentar": 12,
     "nome": "Alberto Fonseca",
-    "presencas": 122,
-    "total_reunioes": 134
+    "presencas": 123,
+    "total_reunioes": 135
   },
   {
     "bid": 7240,
@@ -116,8 +116,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Alexandre Poço",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 8152,
@@ -128,8 +128,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Almiro Moreira",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 8157,
@@ -140,8 +140,8 @@
     "gp": "PSD",
     "missao_parlamentar": 13,
     "nome": "Amílcar Almeida",
-    "presencas": 115,
-    "total_reunioes": 134
+    "presencas": 116,
+    "total_reunioes": 135
   },
   {
     "bid": 7913,
@@ -152,8 +152,8 @@
     "gp": "PS",
     "missao_parlamentar": 4,
     "nome": "Ana Bernardo",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 8179,
@@ -164,8 +164,8 @@
     "gp": "PSD",
     "missao_parlamentar": 2,
     "nome": "Ana Gabriela Cabilhas",
-    "presencas": 122,
-    "total_reunioes": 134
+    "presencas": 123,
+    "total_reunioes": 135
   },
   {
     "bid": 9506,
@@ -176,8 +176,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Ana Isabel Ferreira",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 8196,
@@ -188,8 +188,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Ana Martins",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 4330,
@@ -200,8 +200,8 @@
     "gp": "PSD",
     "missao_parlamentar": 3,
     "nome": "Ana Oliveira",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 9629,
@@ -212,12 +212,12 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Ana Silveira",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 6050,
-    "falta_quorum_votacao": 1,
+    "falta_quorum_votacao": 2,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 20,
     "faltas_nao_classificadas": 2,
@@ -225,19 +225,19 @@
     "missao_parlamentar": 10,
     "nome": "André Pinotes Batista",
     "presencas": 101,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8230,
     "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 0,
+    "faltas_justificadas": 1,
     "faltas_nao_classificadas": 0,
     "gp": "PS",
     "missao_parlamentar": 1,
     "nome": "André Rijo",
     "presencas": 127,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 6535,
@@ -248,8 +248,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "André Ventura",
-    "presencas": 97,
-    "total_reunioes": 125
+    "presencas": 98,
+    "total_reunioes": 126
   },
   {
     "bid": 8246,
@@ -260,8 +260,8 @@
     "gp": "IL",
     "missao_parlamentar": 7,
     "nome": "Angélique Da Teresa",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 8255,
@@ -272,8 +272,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "António Carneiro",
-    "presencas": 104,
-    "total_reunioes": 107
+    "presencas": 105,
+    "total_reunioes": 108
   },
   {
     "bid": 7888,
@@ -284,8 +284,8 @@
     "gp": "PS",
     "missao_parlamentar": 15,
     "nome": "António Mendonça Mendes",
-    "presencas": 114,
-    "total_reunioes": 134
+    "presencas": 115,
+    "total_reunioes": 135
   },
   {
     "bid": 1132,
@@ -296,8 +296,8 @@
     "gp": "PSD",
     "missao_parlamentar": 15,
     "nome": "António Rodrigues",
-    "presencas": 116,
-    "total_reunioes": 134
+    "presencas": 117,
+    "total_reunioes": 135
   },
   {
     "bid": 8269,
@@ -308,8 +308,8 @@
     "gp": "CH",
     "missao_parlamentar": 1,
     "nome": "Armando Grave",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 9641,
@@ -320,8 +320,8 @@
     "gp": "PS",
     "missao_parlamentar": 2,
     "nome": "Armando Mourisco",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 8736,
@@ -332,8 +332,8 @@
     "gp": "CH",
     "missao_parlamentar": 11,
     "nome": "Bernardo Pessanha",
-    "presencas": 112,
-    "total_reunioes": 134
+    "presencas": 113,
+    "total_reunioes": 135
   },
   {
     "bid": 9650,
@@ -344,8 +344,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Bruno Faria",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 7338,
@@ -356,8 +356,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Bruno Nunes",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 2304,
@@ -368,8 +368,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Bruno Ventura",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 1713,
@@ -380,8 +380,8 @@
     "gp": "PSD",
     "missao_parlamentar": 14,
     "nome": "Bruno Vitorino",
-    "presencas": 117,
-    "total_reunioes": 134
+    "presencas": 118,
+    "total_reunioes": 135
   },
   {
     "bid": 9184,
@@ -392,8 +392,8 @@
     "gp": "PSD",
     "missao_parlamentar": 7,
     "nome": "Bárbara do Amaral Correia",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 4147,
@@ -404,32 +404,32 @@
     "gp": "PSD",
     "missao_parlamentar": 4,
     "nome": "Carla Barros",
-    "presencas": 121,
-    "total_reunioes": 134
+    "presencas": 122,
+    "total_reunioes": 135
   },
   {
     "bid": 1458,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 8,
-    "faltas_nao_classificadas": 1,
+    "faltas_nao_classificadas": 0,
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Carlos Alberto Gonçalves",
-    "presencas": 125,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 7948,
-    "falta_quorum_votacao": 1,
+    "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 8,
     "faltas_nao_classificadas": 0,
     "gp": "CH",
     "missao_parlamentar": 6,
     "nome": "Carlos Barbosa",
-    "presencas": 119,
-    "total_reunioes": 134
+    "presencas": 121,
+    "total_reunioes": 135
   },
   {
     "bid": 7325,
@@ -440,8 +440,8 @@
     "gp": "PSD",
     "missao_parlamentar": 3,
     "nome": "Carlos Cação",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 7343,
@@ -452,8 +452,8 @@
     "gp": "IL",
     "missao_parlamentar": 3,
     "nome": "Carlos Guimarães Pinto",
-    "presencas": 117,
-    "total_reunioes": 124
+    "presencas": 118,
+    "total_reunioes": 125
   },
   {
     "bid": 6187,
@@ -464,8 +464,8 @@
     "gp": "PS",
     "missao_parlamentar": 11,
     "nome": "Carlos Pereira",
-    "presencas": 115,
-    "total_reunioes": 134
+    "presencas": 116,
+    "total_reunioes": 135
   },
   {
     "bid": 8783,
@@ -474,10 +474,10 @@
     "faltas_justificadas": 7,
     "faltas_nao_classificadas": 0,
     "gp": "PSD",
-    "missao_parlamentar": 15,
+    "missao_parlamentar": 16,
     "nome": "Carlos Silva Santiago",
     "presencas": 112,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8788,
@@ -488,8 +488,8 @@
     "gp": "PSD",
     "missao_parlamentar": 2,
     "nome": "Carolina Marques",
-    "presencas": 125,
-    "total_reunioes": 134
+    "presencas": 126,
+    "total_reunioes": 135
   },
   {
     "bid": 8165,
@@ -500,8 +500,8 @@
     "gp": "PS",
     "missao_parlamentar": 10,
     "nome": "Catarina Louro",
-    "presencas": 112,
-    "total_reunioes": 134
+    "presencas": 113,
+    "total_reunioes": 135
   },
   {
     "bid": 7387,
@@ -512,8 +512,8 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Catarina Salgueiro",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 8812,
@@ -524,8 +524,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Cláudia Estêvão",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 6547,
@@ -536,8 +536,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Cristina Rodrigues",
-    "presencas": 122,
-    "total_reunioes": 134
+    "presencas": 123,
+    "total_reunioes": 135
   },
   {
     "bid": 7890,
@@ -548,8 +548,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Cristina Vieira Henriques",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 2297,
@@ -560,8 +560,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Cristóvão Norte",
-    "presencas": 121,
-    "total_reunioes": 134
+    "presencas": 122,
+    "total_reunioes": 135
   },
   {
     "bid": 7928,
@@ -572,8 +572,8 @@
     "gp": "PSD",
     "missao_parlamentar": 3,
     "nome": "Célia Freire",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 8832,
@@ -584,8 +584,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Daniel Teixeira",
-    "presencas": 120,
-    "total_reunioes": 134
+    "presencas": 121,
+    "total_reunioes": 135
   },
   {
     "bid": 5852,
@@ -596,8 +596,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Davide Amado",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 6858,
@@ -608,8 +608,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Diogo Pacheco de Amorim",
-    "presencas": 116,
-    "total_reunioes": 134
+    "presencas": 117,
+    "total_reunioes": 135
   },
   {
     "bid": 8863,
@@ -618,22 +618,22 @@
     "faltas_justificadas": 12,
     "faltas_nao_classificadas": 0,
     "gp": "PSD",
-    "missao_parlamentar": 6,
+    "missao_parlamentar": 7,
     "nome": "Dulcineia Catarina Moura",
     "presencas": 115,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 9483,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 1,
+    "faltas_justificadas": 2,
     "faltas_nao_classificadas": 0,
     "gp": "PS",
     "missao_parlamentar": 1,
     "nome": "Dália Miranda",
     "presencas": 130,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 162,
@@ -644,8 +644,8 @@
     "gp": "PS",
     "missao_parlamentar": 39,
     "nome": "Edite Estrela",
-    "presencas": 86,
-    "total_reunioes": 134
+    "presencas": 87,
+    "total_reunioes": 135
   },
   {
     "bid": 7460,
@@ -656,8 +656,8 @@
     "gp": "PS",
     "missao_parlamentar": 6,
     "nome": "Eduardo Pinheiro",
-    "presencas": 121,
-    "total_reunioes": 134
+    "presencas": 122,
+    "total_reunioes": 135
   },
   {
     "bid": 2576,
@@ -668,8 +668,8 @@
     "gp": "CH",
     "missao_parlamentar": 13,
     "nome": "Eduardo Teixeira",
-    "presencas": 120,
-    "total_reunioes": 134
+    "presencas": 121,
+    "total_reunioes": 135
   },
   {
     "bid": 8465,
@@ -678,10 +678,10 @@
     "faltas_justificadas": 5,
     "faltas_nao_classificadas": 0,
     "gp": "CH",
-    "missao_parlamentar": 1,
+    "missao_parlamentar": 2,
     "nome": "Eliseu Neves",
     "presencas": 127,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 4209,
@@ -692,8 +692,8 @@
     "gp": "PS",
     "missao_parlamentar": 22,
     "nome": "Elza Pais",
-    "presencas": 109,
-    "total_reunioes": 134
+    "presencas": 110,
+    "total_reunioes": 135
   },
   {
     "bid": 9389,
@@ -704,8 +704,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Emanuel Câmara",
-    "presencas": 103,
-    "total_reunioes": 107
+    "presencas": 104,
+    "total_reunioes": 108
   },
   {
     "bid": 2114,
@@ -716,8 +716,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Emídio Guerreiro",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 5600,
@@ -728,8 +728,8 @@
     "gp": "PS",
     "missao_parlamentar": 4,
     "nome": "Eurico Brilhante Dias",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 4186,
@@ -738,14 +738,14 @@
     "faltas_justificadas": 3,
     "faltas_nao_classificadas": 0,
     "gp": "PS",
-    "missao_parlamentar": 0,
+    "missao_parlamentar": 1,
     "nome": "Eurídice Pereira",
     "presencas": 126,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8476,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 7,
     "faltas_nao_classificadas": 0,
@@ -753,19 +753,19 @@
     "missao_parlamentar": 4,
     "nome": "Eva Brás Pinho",
     "presencas": 118,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 9332,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 17,
+    "faltas_justificadas": 18,
     "faltas_nao_classificadas": 0,
     "gp": "PS",
     "missao_parlamentar": 2,
     "nome": "Eva Cruzeiro",
     "presencas": 115,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 7040,
@@ -776,8 +776,8 @@
     "gp": "BE",
     "missao_parlamentar": 0,
     "nome": "Fabian Figueiredo",
-    "presencas": 84,
-    "total_reunioes": 84
+    "presencas": 85,
+    "total_reunioes": 85
   },
   {
     "bid": 8017,
@@ -788,8 +788,8 @@
     "gp": "CH",
     "missao_parlamentar": 6,
     "nome": "Felicidade Vital",
-    "presencas": 125,
-    "total_reunioes": 134
+    "presencas": 126,
+    "total_reunioes": 135
   },
   {
     "bid": 9628,
@@ -800,8 +800,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Fernando Queiroga",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 8491,
@@ -812,8 +812,8 @@
     "gp": "L",
     "missao_parlamentar": 4,
     "nome": "Filipa Pinto",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 7332,
@@ -824,8 +824,8 @@
     "gp": "CH",
     "missao_parlamentar": 8,
     "nome": "Filipe Melo",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 1554,
@@ -836,8 +836,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Filipe Neto Brandão",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 9378,
@@ -848,8 +848,8 @@
     "gp": "JPP",
     "missao_parlamentar": 0,
     "nome": "Filipe Sousa",
-    "presencas": 133,
-    "total_reunioes": 134
+    "presencas": 134,
+    "total_reunioes": 135
   },
   {
     "bid": 9060,
@@ -860,8 +860,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Firmino Ferreira",
-    "presencas": 133,
-    "total_reunioes": 134
+    "presencas": 134,
+    "total_reunioes": 135
   },
   {
     "bid": 2397,
@@ -872,8 +872,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Francisco Covelinhas Lopes",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 7341,
@@ -884,12 +884,12 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Francisco César",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 7359,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 4,
     "faltas_nao_classificadas": 0,
@@ -897,7 +897,7 @@
     "missao_parlamentar": 5,
     "nome": "Francisco Figueira",
     "presencas": 125,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 4223,
@@ -908,8 +908,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Francisco Gomes",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 321,
@@ -920,8 +920,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Francisco José Martins",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 7351,
@@ -932,8 +932,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Francisco Pimentel",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 7796,
@@ -944,12 +944,12 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Francisco Sousa Vieira",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 9331,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 5,
     "faltas_nao_classificadas": 1,
@@ -957,7 +957,7 @@
     "missao_parlamentar": 0,
     "nome": "Frederico Francisco",
     "presencas": 128,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 5984,
@@ -968,8 +968,8 @@
     "gp": "PSD",
     "missao_parlamentar": 2,
     "nome": "Germana Rocha",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 1478,
@@ -980,8 +980,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Gonçalo Dinis Capitão",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 8526,
@@ -992,8 +992,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Gonçalo Lage",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 8525,
@@ -1004,8 +1004,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Gonçalo Valente",
-    "presencas": 121,
-    "total_reunioes": 134
+    "presencas": 122,
+    "total_reunioes": 135
   },
   {
     "bid": 5490,
@@ -1016,8 +1016,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Helga Correia",
-    "presencas": 131,
-    "total_reunioes": 133
+    "presencas": 132,
+    "total_reunioes": 134
   },
   {
     "bid": 8546,
@@ -1028,8 +1028,8 @@
     "gp": "PSD",
     "missao_parlamentar": 5,
     "nome": "Hernâni Dias",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 3939,
@@ -1040,8 +1040,8 @@
     "gp": "PS",
     "missao_parlamentar": 3,
     "nome": "Hernâni Loureiro",
-    "presencas": 74,
-    "total_reunioes": 77
+    "presencas": 75,
+    "total_reunioes": 78
   },
   {
     "bid": 7274,
@@ -1052,8 +1052,8 @@
     "gp": "PSD",
     "missao_parlamentar": 12,
     "nome": "Hugo Carneiro",
-    "presencas": 116,
-    "total_reunioes": 134
+    "presencas": 117,
+    "total_reunioes": 135
   },
   {
     "bid": 6013,
@@ -1064,8 +1064,8 @@
     "gp": "PS",
     "missao_parlamentar": 4,
     "nome": "Hugo Costa",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 5509,
@@ -1076,8 +1076,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Hugo Oliveira",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 6857,
@@ -1088,8 +1088,8 @@
     "gp": "PSD",
     "missao_parlamentar": 21,
     "nome": "Hugo Patrício Oliveira",
-    "presencas": 109,
-    "total_reunioes": 134
+    "presencas": 110,
+    "total_reunioes": 135
   },
   {
     "bid": 4300,
@@ -1100,8 +1100,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Hugo Soares",
-    "presencas": 119,
-    "total_reunioes": 134
+    "presencas": 120,
+    "total_reunioes": 135
   },
   {
     "bid": 9484,
@@ -1112,12 +1112,12 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Humberto Brito",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 8551,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 0,
     "faltas_nao_classificadas": 0,
@@ -1125,7 +1125,7 @@
     "missao_parlamentar": 2,
     "nome": "Idalina Durães",
     "presencas": 132,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 7388,
@@ -1136,8 +1136,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Inês Barroso",
-    "presencas": 113,
-    "total_reunioes": 134
+    "presencas": 114,
+    "total_reunioes": 135
   },
   {
     "bid": 6864,
@@ -1148,8 +1148,8 @@
     "gp": "PAN",
     "missao_parlamentar": 0,
     "nome": "Inês de Sousa Real",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 7494,
@@ -1160,20 +1160,20 @@
     "gp": "PS",
     "missao_parlamentar": 3,
     "nome": "Irene Costa",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 4452,
     "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 24,
-    "faltas_nao_classificadas": 1,
+    "faltas_justificadas": 25,
+    "faltas_nao_classificadas": 0,
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Isabel Alves Moreira",
-    "presencas": 106,
-    "total_reunioes": 134
+    "presencas": 107,
+    "total_reunioes": 135
   },
   {
     "bid": 8558,
@@ -1184,8 +1184,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Isabel Fernandes",
-    "presencas": 125,
-    "total_reunioes": 134
+    "presencas": 126,
+    "total_reunioes": 135
   },
   {
     "bid": 6544,
@@ -1196,8 +1196,8 @@
     "gp": "PSD",
     "missao_parlamentar": 2,
     "nome": "Isaura Morais",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 7339,
@@ -1208,8 +1208,8 @@
     "gp": "IL",
     "missao_parlamentar": 2,
     "nome": "Joana Cordeiro",
-    "presencas": 117,
-    "total_reunioes": 134
+    "presencas": 118,
+    "total_reunioes": 135
   },
   {
     "bid": 2885,
@@ -1218,22 +1218,22 @@
     "faltas_justificadas": 0,
     "faltas_nao_classificadas": 0,
     "gp": "PS",
-    "missao_parlamentar": 15,
+    "missao_parlamentar": 16,
     "nome": "Joana Lima",
     "presencas": 118,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 9149,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 8,
-    "faltas_nao_classificadas": 1,
+    "faltas_justificadas": 10,
+    "faltas_nao_classificadas": 0,
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Joana Seabra",
     "presencas": 124,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8425,
@@ -1244,8 +1244,8 @@
     "gp": "PSD",
     "missao_parlamentar": 2,
     "nome": "Joaquim Barbosa",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 7330,
@@ -1254,10 +1254,10 @@
     "faltas_justificadas": 7,
     "faltas_nao_classificadas": 0,
     "gp": "CH",
-    "missao_parlamentar": 7,
+    "missao_parlamentar": 8,
     "nome": "Jorge Galveias",
     "presencas": 120,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8343,
@@ -1268,8 +1268,8 @@
     "gp": "IL",
     "missao_parlamentar": 4,
     "nome": "Jorge Miguel Teixeira",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 8869,
@@ -1280,8 +1280,8 @@
     "gp": "L",
     "missao_parlamentar": 1,
     "nome": "Jorge Pinto",
-    "presencas": 117,
-    "total_reunioes": 134
+    "presencas": 118,
+    "total_reunioes": 135
   },
   {
     "bid": 7723,
@@ -1292,8 +1292,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "José Barreira Soares",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 6731,
@@ -1304,8 +1304,8 @@
     "gp": "PS",
     "missao_parlamentar": 1,
     "nome": "José Carlos Barbosa",
-    "presencas": 133,
-    "total_reunioes": 134
+    "presencas": 134,
+    "total_reunioes": 135
   },
   {
     "bid": 8353,
@@ -1316,8 +1316,8 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "José Carvalho",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 77,
@@ -1328,8 +1328,8 @@
     "gp": "PSD",
     "missao_parlamentar": 15,
     "nome": "José Cesário",
-    "presencas": 88,
-    "total_reunioes": 133
+    "presencas": 89,
+    "total_reunioes": 134
   },
   {
     "bid": 8359,
@@ -1340,8 +1340,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "José Dias Fernandes",
-    "presencas": 114,
-    "total_reunioes": 134
+    "presencas": 115,
+    "total_reunioes": 135
   },
   {
     "bid": 7396,
@@ -1352,8 +1352,8 @@
     "gp": "CH",
     "missao_parlamentar": 1,
     "nome": "José Dotti",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 7406,
@@ -1364,12 +1364,12 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "José Lago Gonçalves",
-    "presencas": 132,
-    "total_reunioes": 133
+    "presencas": 133,
+    "total_reunioes": 134
   },
   {
     "bid": 2105,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 11,
     "faltas_nao_classificadas": 0,
@@ -1377,7 +1377,7 @@
     "missao_parlamentar": 0,
     "nome": "José Luís Carneiro",
     "presencas": 123,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 2061,
@@ -1386,10 +1386,10 @@
     "faltas_justificadas": 8,
     "faltas_nao_classificadas": 1,
     "gp": "PSD",
-    "missao_parlamentar": 15,
+    "missao_parlamentar": 16,
     "nome": "José Pedro Aguiar-Branco",
     "presencas": 110,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 7317,
@@ -1400,8 +1400,8 @@
     "gp": "PSD",
     "missao_parlamentar": 4,
     "nome": "João Antunes dos Santos",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 7589,
@@ -1412,8 +1412,8 @@
     "gp": "CH",
     "missao_parlamentar": 1,
     "nome": "João Lopes Aleixo",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 7358,
@@ -1424,8 +1424,8 @@
     "gp": "CH",
     "missao_parlamentar": 5,
     "nome": "João Paulo Graça",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 7408,
@@ -1436,20 +1436,20 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "João Pedro Louro",
-    "presencas": 119,
-    "total_reunioes": 134
+    "presencas": 120,
+    "total_reunioes": 135
   },
   {
     "bid": 1657,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 5,
+    "faltas_justificadas": 6,
     "faltas_nao_classificadas": 0,
     "gp": "CDS-PP",
     "missao_parlamentar": 1,
     "nome": "João Pinho de Almeida",
     "presencas": 128,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8591,
@@ -1460,8 +1460,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "João Ribeiro",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 8596,
@@ -1472,8 +1472,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "João Tilly",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 4405,
@@ -1484,8 +1484,8 @@
     "gp": "PS",
     "missao_parlamentar": 20,
     "nome": "João Torres",
-    "presencas": 105,
-    "total_reunioes": 134
+    "presencas": 106,
+    "total_reunioes": 135
   },
   {
     "bid": 4551,
@@ -1496,8 +1496,8 @@
     "gp": "PS",
     "missao_parlamentar": 2,
     "nome": "Júlia Rodrigues",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 9110,
@@ -1508,8 +1508,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Leandro Ferreira Luís",
-    "presencas": 95,
-    "total_reunioes": 101
+    "presencas": 96,
+    "total_reunioes": 102
   },
   {
     "bid": 5595,
@@ -1520,8 +1520,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Leonor Cipriano",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 8387,
@@ -1544,8 +1544,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Liliana Fidalgo",
-    "presencas": 101,
-    "total_reunioes": 107
+    "presencas": 102,
+    "total_reunioes": 108
   },
   {
     "bid": 7039,
@@ -1556,8 +1556,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Liliana Sousa",
-    "presencas": 74,
-    "total_reunioes": 75
+    "presencas": 75,
+    "total_reunioes": 76
   },
   {
     "bid": 9073,
@@ -1568,8 +1568,8 @@
     "gp": "CH",
     "missao_parlamentar": 1,
     "nome": "Lina Pinheiro",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 8396,
@@ -1580,8 +1580,8 @@
     "gp": "PS",
     "missao_parlamentar": 15,
     "nome": "Luís Dias",
-    "presencas": 116,
-    "total_reunioes": 134
+    "presencas": 117,
+    "total_reunioes": 135
   },
   {
     "bid": 5677,
@@ -1590,10 +1590,10 @@
     "faltas_justificadas": 2,
     "faltas_nao_classificadas": 0,
     "gp": "PS",
-    "missao_parlamentar": 20,
+    "missao_parlamentar": 21,
     "nome": "Luís Graça",
     "presencas": 112,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 4126,
@@ -1604,8 +1604,8 @@
     "gp": "PS",
     "missao_parlamentar": 7,
     "nome": "Luís Moreira Testa",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 7353,
@@ -1616,8 +1616,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Luís Paulo Fernandes",
-    "presencas": 125,
-    "total_reunioes": 134
+    "presencas": 126,
+    "total_reunioes": 135
   },
   {
     "bid": 8418,
@@ -1628,8 +1628,8 @@
     "gp": "CH",
     "missao_parlamentar": 4,
     "nome": "Madalena Cordeiro",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 7347,
@@ -1640,8 +1640,8 @@
     "gp": "CH",
     "missao_parlamentar": 10,
     "nome": "Manuel Magno",
-    "presencas": 83,
-    "total_reunioes": 134
+    "presencas": 84,
+    "total_reunioes": 135
   },
   {
     "bid": 9617,
@@ -1652,8 +1652,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Manuela Carvalho",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 4365,
@@ -1664,8 +1664,8 @@
     "gp": "CH",
     "missao_parlamentar": 23,
     "nome": "Manuela Tender",
-    "presencas": 109,
-    "total_reunioes": 134
+    "presencas": 110,
+    "total_reunioes": 135
   },
   {
     "bid": 4484,
@@ -1674,10 +1674,10 @@
     "faltas_justificadas": 1,
     "faltas_nao_classificadas": 0,
     "gp": "PSD",
-    "missao_parlamentar": 0,
+    "missao_parlamentar": 1,
     "nome": "Marco Claudino",
     "presencas": 133,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 2209,
@@ -1688,8 +1688,8 @@
     "gp": "PS",
     "missao_parlamentar": 40,
     "nome": "Marcos Perestrello",
-    "presencas": 92,
-    "total_reunioes": 134
+    "presencas": 93,
+    "total_reunioes": 135
   },
   {
     "bid": 7965,
@@ -1700,8 +1700,8 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Marcus Santos",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 9577,
@@ -1712,8 +1712,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Margarida Afonso",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 4090,
@@ -1724,8 +1724,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Margarida Saavedra",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 8613,
@@ -1736,8 +1736,8 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Maria José Aguiar",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 7973,
@@ -1748,8 +1748,8 @@
     "gp": "IL",
     "missao_parlamentar": 0,
     "nome": "Mariana Leitão",
-    "presencas": 120,
-    "total_reunioes": 134
+    "presencas": 121,
+    "total_reunioes": 135
   },
   {
     "bid": 6934,
@@ -1760,8 +1760,8 @@
     "gp": "PS",
     "missao_parlamentar": 9,
     "nome": "Mariana Vieira da Silva",
-    "presencas": 119,
-    "total_reunioes": 134
+    "presencas": 120,
+    "total_reunioes": 135
   },
   {
     "bid": 7385,
@@ -1772,8 +1772,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Marta Martins da Silva",
-    "presencas": 125,
-    "total_reunioes": 134
+    "presencas": 126,
+    "total_reunioes": 135
   },
   {
     "bid": 8650,
@@ -1784,8 +1784,8 @@
     "gp": "PSD",
     "missao_parlamentar": 6,
     "nome": "Martim Syder",
-    "presencas": 122,
-    "total_reunioes": 134
+    "presencas": 123,
+    "total_reunioes": 135
   },
   {
     "bid": 4328,
@@ -1796,12 +1796,12 @@
     "gp": "PSD",
     "missao_parlamentar": 15,
     "nome": "Maurício Marques",
-    "presencas": 115,
-    "total_reunioes": 134
+    "presencas": 116,
+    "total_reunioes": 135
   },
   {
     "bid": 5841,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 6,
     "faltas_nao_classificadas": 0,
@@ -1809,7 +1809,7 @@
     "missao_parlamentar": 0,
     "nome": "Miguel Cabrita",
     "presencas": 128,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8374,
@@ -1820,32 +1820,32 @@
     "gp": "PSD",
     "missao_parlamentar": 2,
     "nome": "Miguel Guimarães",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 6706,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 13,
-    "faltas_nao_classificadas": 1,
+    "faltas_nao_classificadas": 0,
     "gp": "PS",
     "missao_parlamentar": 4,
     "nome": "Miguel Matos",
-    "presencas": 107,
-    "total_reunioes": 127
+    "presencas": 109,
+    "total_reunioes": 128
   },
   {
     "bid": 9428,
-    "falta_quorum_votacao": 1,
+    "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 8,
-    "faltas_nao_classificadas": 1,
+    "faltas_justificadas": 10,
+    "faltas_nao_classificadas": 0,
     "gp": "IL",
     "missao_parlamentar": 0,
     "nome": "Miguel Rangel",
-    "presencas": 102,
-    "total_reunioes": 112
+    "presencas": 103,
+    "total_reunioes": 113
   },
   {
     "bid": 2071,
@@ -1856,8 +1856,8 @@
     "gp": "PSD",
     "missao_parlamentar": 11,
     "nome": "Miguel Santos",
-    "presencas": 112,
-    "total_reunioes": 134
+    "presencas": 113,
+    "total_reunioes": 135
   },
   {
     "bid": 8636,
@@ -1868,8 +1868,8 @@
     "gp": "IL",
     "missao_parlamentar": 2,
     "nome": "Mário Amorim Lopes",
-    "presencas": 118,
-    "total_reunioes": 134
+    "presencas": 119,
+    "total_reunioes": 135
   },
   {
     "bid": 9020,
@@ -1880,8 +1880,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Nuna Menezes",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 6878,
@@ -1890,14 +1890,14 @@
     "faltas_justificadas": 1,
     "faltas_nao_classificadas": 1,
     "gp": "PS",
-    "missao_parlamentar": 22,
+    "missao_parlamentar": 23,
     "nome": "Nuno Fazenda",
     "presencas": 109,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8693,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 6,
     "faltas_nao_classificadas": 0,
@@ -1905,7 +1905,7 @@
     "missao_parlamentar": 5,
     "nome": "Nuno Gabriel",
     "presencas": 122,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8689,
@@ -1916,8 +1916,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Nuno Jorge Gonçalves",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 8778,
@@ -1928,8 +1928,8 @@
     "gp": "CH",
     "missao_parlamentar": 3,
     "nome": "Nuno Simões de Melo",
-    "presencas": 125,
-    "total_reunioes": 134
+    "presencas": 126,
+    "total_reunioes": 135
   },
   {
     "bid": 8698,
@@ -1940,8 +1940,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Olga Freire",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 7971,
@@ -1952,20 +1952,20 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Patrícia Almeida",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 7355,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 8,
+    "faltas_justificadas": 9,
     "faltas_nao_classificadas": 0,
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Patrícia Carvalho",
     "presencas": 126,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 6371,
@@ -1976,8 +1976,8 @@
     "gp": "PS",
     "missao_parlamentar": 6,
     "nome": "Patrícia Faro",
-    "presencas": 123,
-    "total_reunioes": 134
+    "presencas": 124,
+    "total_reunioes": 135
   },
   {
     "bid": 6968,
@@ -1988,8 +1988,8 @@
     "gp": "L",
     "missao_parlamentar": 5,
     "nome": "Patrícia Gonçalves",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 9409,
@@ -2000,8 +2000,8 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Patrícia Nascimento",
-    "presencas": 113,
-    "total_reunioes": 134
+    "presencas": 114,
+    "total_reunioes": 135
   },
   {
     "bid": 3918,
@@ -2010,10 +2010,10 @@
     "faltas_justificadas": 5,
     "faltas_nao_classificadas": 0,
     "gp": "PSD",
-    "missao_parlamentar": 18,
+    "missao_parlamentar": 19,
     "nome": "Paula Cardoso",
     "presencas": 111,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 2641,
@@ -2024,24 +2024,24 @@
     "gp": "PSD",
     "missao_parlamentar": 8,
     "nome": "Paulo Cavaleiro",
-    "presencas": 120,
-    "total_reunioes": 134
+    "presencas": 121,
+    "total_reunioes": 135
   },
   {
     "bid": 7504,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 0,
-    "faltas_nao_classificadas": 1,
+    "faltas_justificadas": 1,
+    "faltas_nao_classificadas": 0,
     "gp": "PSD",
     "missao_parlamentar": 3,
     "nome": "Paulo Edson Cunha",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 9357,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 16,
     "faltas_nao_classificadas": 0,
@@ -2049,7 +2049,7 @@
     "missao_parlamentar": 2,
     "nome": "Paulo Lopes Marcelo",
     "presencas": 115,
-    "total_reunioes": 133
+    "total_reunioes": 134
   },
   {
     "bid": 9097,
@@ -2060,8 +2060,8 @@
     "gp": "PS",
     "missao_parlamentar": 2,
     "nome": "Paulo Lopes Silva",
-    "presencas": 120,
-    "total_reunioes": 134
+    "presencas": 121,
+    "total_reunioes": 135
   },
   {
     "bid": 6537,
@@ -2072,8 +2072,8 @@
     "gp": "PSD",
     "missao_parlamentar": 2,
     "nome": "Paulo Moniz",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 6932,
@@ -2084,12 +2084,12 @@
     "gp": "L",
     "missao_parlamentar": 2,
     "nome": "Paulo Muacho",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 6178,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 15,
     "faltas_nao_classificadas": 0,
@@ -2097,7 +2097,7 @@
     "missao_parlamentar": 5,
     "nome": "Paulo Neves",
     "presencas": 114,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8723,
@@ -2106,10 +2106,10 @@
     "faltas_justificadas": 10,
     "faltas_nao_classificadas": 0,
     "gp": "CDS-PP",
-    "missao_parlamentar": 8,
+    "missao_parlamentar": 9,
     "nome": "Paulo Núncio",
     "presencas": 116,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8730,
@@ -2120,20 +2120,20 @@
     "gp": "CH",
     "missao_parlamentar": 3,
     "nome": "Paulo Seco",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 1738,
-    "falta_quorum_votacao": 5,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 9,
+    "faltas_justificadas": 12,
     "faltas_nao_classificadas": 2,
     "gp": "PSD",
     "missao_parlamentar": 12,
     "nome": "Pedro Alves",
-    "presencas": 105,
-    "total_reunioes": 134
+    "presencas": 107,
+    "total_reunioes": 135
   },
   {
     "bid": 8879,
@@ -2144,8 +2144,8 @@
     "gp": "PSD",
     "missao_parlamentar": 4,
     "nome": "Pedro Coelho",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 1893,
@@ -2156,20 +2156,20 @@
     "gp": "PS",
     "missao_parlamentar": 9,
     "nome": "Pedro Coimbra",
-    "presencas": 109,
-    "total_reunioes": 134
+    "presencas": 110,
+    "total_reunioes": 135
   },
   {
     "bid": 7346,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 12,
+    "faltas_justificadas": 13,
     "faltas_nao_classificadas": 0,
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Pedro Correia",
     "presencas": 120,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 4453,
@@ -2180,8 +2180,8 @@
     "gp": "PS",
     "missao_parlamentar": 2,
     "nome": "Pedro Delgado Alves",
-    "presencas": 125,
-    "total_reunioes": 134
+    "presencas": 126,
+    "total_reunioes": 135
   },
   {
     "bid": 7391,
@@ -2192,8 +2192,8 @@
     "gp": "CH",
     "missao_parlamentar": 19,
     "nome": "Pedro Pessanha",
-    "presencas": 104,
-    "total_reunioes": 134
+    "presencas": 105,
+    "total_reunioes": 135
   },
   {
     "bid": 7336,
@@ -2204,8 +2204,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Pedro Pinto",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 1992,
@@ -2214,10 +2214,10 @@
     "faltas_justificadas": 7,
     "faltas_nao_classificadas": 0,
     "gp": "PSD",
-    "missao_parlamentar": 32,
+    "missao_parlamentar": 33,
     "nome": "Pedro Roque",
     "presencas": 95,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 9358,
@@ -2228,8 +2228,8 @@
     "gp": "PSD",
     "missao_parlamentar": 2,
     "nome": "Pedro Soares Pimenta",
-    "presencas": 89,
-    "total_reunioes": 92
+    "presencas": 90,
+    "total_reunioes": 93
   },
   {
     "bid": 8898,
@@ -2240,8 +2240,8 @@
     "gp": "CH",
     "missao_parlamentar": 5,
     "nome": "Pedro Tavares",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 8888,
@@ -2252,8 +2252,8 @@
     "gp": "PS",
     "missao_parlamentar": 4,
     "nome": "Pedro Vaz",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 416,
@@ -2264,8 +2264,8 @@
     "gp": "PS",
     "missao_parlamentar": 3,
     "nome": "Pedro do Carmo",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 7345,
@@ -2276,8 +2276,8 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Pedro dos Santos Frazão",
-    "presencas": 109,
-    "total_reunioes": 134
+    "presencas": 110,
+    "total_reunioes": 135
   },
   {
     "bid": 469,
@@ -2288,8 +2288,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Porfírio Silva",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 9007,
@@ -2300,8 +2300,8 @@
     "gp": "CH",
     "missao_parlamentar": 4,
     "nome": "Raul Melo",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 2106,
@@ -2312,8 +2312,8 @@
     "gp": "PSD",
     "missao_parlamentar": 17,
     "nome": "Regina Bastos",
-    "presencas": 93,
-    "total_reunioes": 134
+    "presencas": 94,
+    "total_reunioes": 135
   },
   {
     "bid": 8921,
@@ -2324,8 +2324,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Ricardo Aires",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 9108,
@@ -2336,24 +2336,24 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Ricardo Barroso",
-    "presencas": 120,
-    "total_reunioes": 134
+    "presencas": 121,
+    "total_reunioes": 135
   },
   {
     "bid": 7586,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 7,
+    "faltas_justificadas": 8,
     "faltas_nao_classificadas": 0,
     "gp": "PSD",
     "missao_parlamentar": 4,
     "nome": "Ricardo Carlos",
     "presencas": 120,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8916,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 18,
     "faltas_nao_classificadas": 0,
@@ -2361,11 +2361,11 @@
     "missao_parlamentar": 27,
     "nome": "Ricardo Carvalho",
     "presencas": 89,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 8918,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 22,
     "faltas_nao_classificadas": 0,
@@ -2373,19 +2373,19 @@
     "missao_parlamentar": 7,
     "nome": "Ricardo Dias Pinto",
     "presencas": 105,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 7731,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 16,
-    "faltas_nao_classificadas": 1,
+    "faltas_justificadas": 18,
+    "faltas_nao_classificadas": 0,
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Ricardo Lima",
     "presencas": 117,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 9543,
@@ -2394,10 +2394,10 @@
     "faltas_justificadas": 3,
     "faltas_nao_classificadas": 0,
     "gp": "CH",
-    "missao_parlamentar": 4,
+    "missao_parlamentar": 5,
     "nome": "Ricardo Lopes Reis",
     "presencas": 127,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 7883,
@@ -2408,8 +2408,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Ricardo Moreira",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 7205,
@@ -2420,8 +2420,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Ricardo Oliveira",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 7390,
@@ -2432,8 +2432,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Rita Matias",
-    "presencas": 112,
-    "total_reunioes": 134
+    "presencas": 113,
+    "total_reunioes": 135
   },
   {
     "bid": 7363,
@@ -2444,8 +2444,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Rodrigo Alves Taxa",
-    "presencas": 109,
-    "total_reunioes": 134
+    "presencas": 110,
+    "total_reunioes": 135
   },
   {
     "bid": 6945,
@@ -2456,8 +2456,8 @@
     "gp": "IL",
     "missao_parlamentar": 4,
     "nome": "Rodrigo Saraiva",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 5610,
@@ -2468,8 +2468,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Rosa Isabel Cruz",
-    "presencas": 134,
-    "total_reunioes": 134
+    "presencas": 135,
+    "total_reunioes": 135
   },
   {
     "bid": 7344,
@@ -2480,8 +2480,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Rui Afonso",
-    "presencas": 133,
-    "total_reunioes": 134
+    "presencas": 134,
+    "total_reunioes": 135
   },
   {
     "bid": 8951,
@@ -2492,8 +2492,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Rui Cardoso",
-    "presencas": 126,
-    "total_reunioes": 134
+    "presencas": 127,
+    "total_reunioes": 135
   },
   {
     "bid": 8946,
@@ -2504,8 +2504,8 @@
     "gp": "CH",
     "missao_parlamentar": 0,
     "nome": "Rui Fernandes",
-    "presencas": 112,
-    "total_reunioes": 117
+    "presencas": 113,
+    "total_reunioes": 118
   },
   {
     "bid": 1517,
@@ -2516,8 +2516,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Rui Jorge Santos",
-    "presencas": 124,
-    "total_reunioes": 134
+    "presencas": 125,
+    "total_reunioes": 135
   },
   {
     "bid": 7342,
@@ -2528,8 +2528,8 @@
     "gp": "CH",
     "missao_parlamentar": 6,
     "nome": "Rui Paulo Sousa",
-    "presencas": 118,
-    "total_reunioes": 134
+    "presencas": 119,
+    "total_reunioes": 135
   },
   {
     "bid": 7331,
@@ -2540,8 +2540,8 @@
     "gp": "IL",
     "missao_parlamentar": 3,
     "nome": "Rui Rocha",
-    "presencas": 109,
-    "total_reunioes": 134
+    "presencas": 110,
+    "total_reunioes": 135
   },
   {
     "bid": 9505,
@@ -2552,20 +2552,20 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Rui Rocha Pereira",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 7337,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 17,
-    "faltas_nao_classificadas": 1,
+    "faltas_justificadas": 18,
+    "faltas_nao_classificadas": 0,
     "gp": "L",
     "missao_parlamentar": 0,
     "nome": "Rui Tavares",
-    "presencas": 116,
-    "total_reunioes": 134
+    "presencas": 117,
+    "total_reunioes": 135
   },
   {
     "bid": 8962,
@@ -2576,20 +2576,20 @@
     "gp": "PS",
     "missao_parlamentar": 1,
     "nome": "Sandra Lopes",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 5749,
-    "falta_quorum_votacao": 1,
+    "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
-    "faltas_justificadas": 14,
+    "faltas_justificadas": 15,
     "faltas_nao_classificadas": 0,
     "gp": "PSD",
     "missao_parlamentar": 7,
     "nome": "Sandra Pereira",
-    "presencas": 109,
-    "total_reunioes": 134
+    "presencas": 110,
+    "total_reunioes": 135
   },
   {
     "bid": 7373,
@@ -2600,8 +2600,8 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Sandra Ribeiro",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 6710,
@@ -2612,8 +2612,8 @@
     "gp": "PS",
     "missao_parlamentar": 1,
     "nome": "Sofia Andrade",
-    "presencas": 128,
-    "total_reunioes": 134
+    "presencas": 129,
+    "total_reunioes": 135
   },
   {
     "bid": 9107,
@@ -2624,8 +2624,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Sofia Machado Fernandes",
-    "presencas": 133,
-    "total_reunioes": 134
+    "presencas": 134,
+    "total_reunioes": 135
   },
   {
     "bid": 8982,
@@ -2636,8 +2636,8 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Sofia Pereira",
-    "presencas": 127,
-    "total_reunioes": 134
+    "presencas": 128,
+    "total_reunioes": 135
   },
   {
     "bid": 6081,
@@ -2648,8 +2648,8 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Sonia dos Reis",
-    "presencas": 131,
-    "total_reunioes": 134
+    "presencas": 132,
+    "total_reunioes": 135
   },
   {
     "bid": 6962,
@@ -2660,8 +2660,8 @@
     "gp": "PS",
     "missao_parlamentar": 1,
     "nome": "Susana Correia",
-    "presencas": 129,
-    "total_reunioes": 134
+    "presencas": 130,
+    "total_reunioes": 135
   },
   {
     "bid": 9109,
@@ -2672,8 +2672,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Sónia Margarida Fernandes",
-    "presencas": 119,
-    "total_reunioes": 134
+    "presencas": 120,
+    "total_reunioes": 135
   },
   {
     "bid": 8091,
@@ -2684,8 +2684,8 @@
     "gp": "CH",
     "missao_parlamentar": 2,
     "nome": "Sónia Monteiro",
-    "presencas": 114,
-    "total_reunioes": 134
+    "presencas": 115,
+    "total_reunioes": 135
   },
   {
     "bid": 1897,
@@ -2696,20 +2696,20 @@
     "gp": "PSD",
     "missao_parlamentar": 0,
     "nome": "Teresa Morais",
-    "presencas": 132,
-    "total_reunioes": 134
+    "presencas": 133,
+    "total_reunioes": 135
   },
   {
     "bid": 2445,
     "falta_quorum_votacao": 0,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 0,
-    "faltas_nao_classificadas": 1,
+    "faltas_nao_classificadas": 0,
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Tiago Barbosa Ribeiro",
-    "presencas": 133,
-    "total_reunioes": 134
+    "presencas": 135,
+    "total_reunioes": 135
   },
   {
     "bid": 7012,
@@ -2725,7 +2725,7 @@
   },
   {
     "bid": 7369,
-    "falta_quorum_votacao": 0,
+    "falta_quorum_votacao": 1,
     "faltas_injustificadas": 0,
     "faltas_justificadas": 15,
     "faltas_nao_classificadas": 0,
@@ -2733,7 +2733,7 @@
     "missao_parlamentar": 0,
     "nome": "Vanessa Barata",
     "presencas": 119,
-    "total_reunioes": 134
+    "total_reunioes": 135
   },
   {
     "bid": 4221,
@@ -2744,8 +2744,8 @@
     "gp": "PSD",
     "missao_parlamentar": 1,
     "nome": "Vânia Jesus",
-    "presencas": 130,
-    "total_reunioes": 134
+    "presencas": 131,
+    "total_reunioes": 135
   },
   {
     "bid": 9174,
@@ -2756,7 +2756,7 @@
     "gp": "PS",
     "missao_parlamentar": 0,
     "nome": "Vítor Guerreiro",
-    "presencas": 72,
-    "total_reunioes": 75
+    "presencas": 73,
+    "total_reunioes": 76
   }
 ]

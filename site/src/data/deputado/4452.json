@@ -5,10 +5,17 @@
   "nome": "Isabel Alves Moreira",
   "sessoes": [
     {
-      "data": "2026-11-25",
-      "estado": "F",
-      "estado_label": "Falta",
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
+      "data": "2026-11-25",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Doença",
       "reuniao_bid": 387371
     },
     {
@@ -944,11 +951,10 @@
     }
   ],
   "totais": {
-    "F": 1,
-    "FJ": 24,
+    "FJ": 25,
     "FQV": 1,
-    "P": 106,
+    "P": 107,
     "PNO": 2
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }

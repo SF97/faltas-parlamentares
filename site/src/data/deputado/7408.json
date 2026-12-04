@@ -5,6 +5,13 @@
   "nome": "João Pedro Louro",
   "sessoes": [
     {
+      "data": "2026-12-02",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387553
+    },
+    {
       "data": "2026-11-25",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -945,7 +952,7 @@
   ],
   "totais": {
     "FJ": 15,
-    "P": 119
+    "P": 120
   },
-  "total_reunioes": 134
+  "total_reunioes": 135
 }
