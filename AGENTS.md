@@ -13,50 +13,29 @@ The ingest output is *committed* to the repo by the cron job; the site rebuilds 
 
 ## Common commands
 
-With mise, these tasks can be run from anywhere in the repository:
+Run these commands from the repository root.
 
 ```bash
-mise //:install
-mise //:lint
-mise //:lint-actions
-mise //ingest:sync
-mise //ingest:run
-mise //ingest:refresh
-mise //ingest:lint
-mise //ingest:lint-fix
-mise //ingest:format
-mise //site:dev
-mise //site:build
-mise //site:lint
-mise //site:lint-fix
-mise //site:preview
-```
-
-The underlying commands are:
-
-```bash
-# Workspace (run from repository root)
 pnpm install --frozen-lockfile
-
-# Ingest (run from ingest/)
-pnpm --dir . exec python -m ingest.main         # uses local HTTP cache under ingest/.cache/http
-FALTAS_NO_CACHE=1 pnpm --dir . exec python -m ingest.main   # force re-fetch (what CI uses)
-pnpm --dir . exec ruff check .
-pnpm --dir . exec ruff format --check .
-
-# Site (run from site/) — pnpm only, not npm
-pnpm install
-pnpm dev          # http://localhost:4321
-pnpm build        # outputs to site/dist
 pnpm lint
-pnpm lint:fix
+pnpm lint:actions
+pnpm ingest:sync
+pnpm ingest
+pnpm ingest:refresh
+pnpm ingest:lint
+pnpm ingest:lint:fix
+pnpm ingest:format
+pnpm ingest:format:check
+pnpm dev
+pnpm build
+pnpm --dir site lint
+pnpm --dir site lint:fix
 pnpm preview
-
-# Repository root
-mise //:lint-actions  # installs jactionlint and ShellCheck for workflow scripts
 ```
 
-Ingest run/refresh tasks use a filtered production-only install; ingest sync/lint include dev dependencies. Site tasks use a site-only install. Root install prepares the full workspace; root lint installs only dev dependencies for both projects. act, jactionlint, and ShellCheck are task-specific mise tools.
+Root `pnpm lint` installs development dependencies before checking workflows, ingest, and site. For standalone lint commands, install the corresponding dependencies first. The root dev dependencies pin act, jactionlint, and ShellCheck. Use `pnpm ingest:sync` to install Ruff, and `pnpm install --filter @faltas-parlamentares/site --frozen-lockfile` for a site-only install.
+
+The ingest commands explicitly install production-only Python dependencies. CI disables pnpm's automatic install before scripts so the filtered install controls which dependencies are installed. `pnpm ingest` uses the local HTTP cache and `pnpm ingest:refresh` bypasses it. Both run `python -m ingest.main` from `ingest/` via pnpm.
 
 There is no test suite. Python uses Ruff, the site uses Oxlint for JavaScript, TypeScript, and Astro frontmatter, and GitHub Actions uses jactionlint with the correctness profile and ShellCheck. Oxlint does not lint Astro template markup.
 
@@ -89,5 +68,5 @@ There is no test suite. Python uses Ruff, the site uses Oxlint for JavaScript, T
 - All user-facing text is **Portuguese (PT-PT)**.
 - Scope is **XVII Legislatura only**. Don't add multi-legislature logic unless asked.
 - Before updating Node.js in `package.json` or Cloudflare Pages, verify that the exact target version has a definition in [node-build's `main` branch](https://github.com/nodenv/node-build/tree/main/share/node-build). Wait for the definition to merge before updating.
-- pnpm configuration at the repository root manages Python dependencies in ingest and JavaScript dependencies in site. The workspace lists site and ingest; ingest is a Python project defined by pyproject.toml and has no package.json. mise owns ingest tasks and combined lint; root pnpm lint/ingest scripts delegate to mise. Select ingest installs by the Python project name (`--filter faltas-parlamentares-ingest --fail-if-no-match`). pnpm selects Python using ingest/.python-version; supportedArchitectures defines the lockfile platforms. JavaScript uses root pnpm-lock.yaml; Python uses ingest/pylock.toml. Run pnpm install --no-frozen-lockfile at the root after changing dependencies.
+- pnpm configuration at the repository root manages Python dependencies in ingest and JavaScript dependencies in site. The workspace lists site and ingest; ingest is a Python project defined by pyproject.toml and has no package.json. The root package.json defines ingest and combined lint scripts. Select ingest installs by the Python project name (`--filter faltas-parlamentares-ingest --fail-if-no-match`). pnpm selects Python using ingest/.python-version; supportedArchitectures defines the lockfile platforms. JavaScript uses root pnpm-lock.yaml; Python uses ingest/pylock.toml. Run pnpm install --no-frozen-lockfile at the root after changing dependencies.
 - Don't commit `ingest/.cache/` (gitignored). The committed data lives in `site/src/data/`.

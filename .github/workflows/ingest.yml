@@ -38,8 +38,7 @@ jobs:
             echo "refresh=true" >> "$GITHUB_OUTPUT"
           else
             git diff --name-only "$BASE_SHA...$HEAD_SHA" -- \
-              ingest/ package.json pnpm-workspace.yaml mise.toml \
-              .github/actions/read-mise-version/ \
+              ingest/ package.json pnpm-workspace.yaml pnpm-lock.yaml \
               .github/workflows/ingest.yml .github/workflows/update.yml \
               > "$RUNNER_TEMP/ingest-changes.txt"
             if [[ -s "$RUNNER_TEMP/ingest-changes.txt" ]]; then
@@ -50,17 +49,13 @@ jobs:
             fi
           fi
 
-      - uses: ./.github/actions/read-mise-version
-        id: mise-version
-        if: steps.changes.outputs.refresh == 'true'
-
-      - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         if: steps.changes.outputs.refresh == 'true'
         with:
-          version: ${{ steps.mise-version.outputs.version }}
-          cache: ${{ !env.ACT }}
-          install_args: "python pnpm"
+          install: false
 
       - name: Atualizar dados sem cache HTTP
         if: steps.changes.outputs.refresh == 'true'
-        run: mise //ingest:refresh
+        env:
+          PNPM_CONFIG_VERIFY_DEPS_BEFORE_RUN: 'false'
+        run: pnpm ingest:refresh
