@@ -11,10 +11,10 @@
     "lint:fix": "oxlint --fix"
   },
   "dependencies": {
-    "astro": "7.4.13"
+    "astro": "7.4.14"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "3.7.6",
-    "oxlint": "1.95.0"
+    "@astrojs/sitemap": "3.7.7",
+    "oxlint": "1.96.0"
   }
 }
