@@ -16,66 +16,37 @@ Os dados vêm das páginas oficiais de [presenças em reuniões plenárias](http
 
 ## Desenvolvimento
 
-A versão em `min_version` no ficheiro `mise.toml` é o mínimo para uso local e a versão instalada pelo GitHub Actions.
+Instalar o [pnpm](https://pnpm.io/installation). O `package.json` define a versão do pnpm e o intervalo de versões do Node.js. O pnpm descarrega as versões necessárias de acordo com a política de idade mínima e gere o ambiente Python do ingest. Para usar também o comando `node` diretamente na shell, pode instalar o binário global com `pnpm runtime set node 26.14.0 --global`.
 
-Com [mise](https://mise.jdx.dev/), a partir da raiz do repositório:
-
-```bash
-mise install --monorepo # instala as ferramentas dos dois projetos
-mise //:install        # instala as dependências Python e JavaScript
-mise //:lint           # executa todos os linters do repositório
-mise //:lint-actions   # verifica GitHub Actions e os scripts shell
-mise //ingest:sync    # instala as dependências Python
-mise //ingest:run     # corre o ingest com a cache HTTP local
-mise //ingest:refresh # corre o ingest sem a cache HTTP
-mise //ingest:lint    # verifica e valida a formatação do Python
-mise //ingest:lint-fix # corrige e formata o Python
-mise //ingest:format  # formata o Python
-mise //site:dev       # inicia o site em http://localhost:4321
-mise //site:build     # gera site/dist
-mise //site:lint      # verifica JavaScript, TypeScript e frontmatter Astro
-mise //site:lint-fix  # corrige automaticamente problemas do Oxlint
-mise //site:preview   # pré-visualiza o site gerado
-```
-
-Os comandos subjacentes também podem ser executados diretamente:
+A partir da raiz do repositório, preparar o workspace e executar os comandos necessários.
 
 ```bash
-# Workspace (a partir da raiz)
-pnpm install --frozen-lockfile
-pnpm dev        # inicia o site
-pnpm build      # gera site/dist/
-pnpm lint       # executa os linters através do mise (requer mise)
-pnpm ingest     # corre o ingest através do mise (requer mise)
-
-# Ingest (Python)
-cd ingest
-pnpm --dir . exec python -m ingest.main                  # usa cache local em ingest/.cache/http
-FALTAS_NO_CACHE=1 pnpm --dir . exec python -m ingest.main  # força re-fetch (como o CI)
-pnpm --dir . exec ruff check .
-pnpm --dir . exec ruff format --check .
-
-# Site (Astro) — pnpm, não npm
-cd ../site
-pnpm dev        # http://localhost:4321
-pnpm build      # gera dist/
-pnpm lint       # verifica JavaScript, TypeScript e frontmatter Astro
-pnpm lint:fix   # corrige automaticamente problemas do Oxlint
-pnpm preview    # serve dist/
+pnpm install --frozen-lockfile # instala as dependências Python e JavaScript
+pnpm lint                     # instala as dependências de desenvolvimento e corre todos os linters
+pnpm lint:actions             # verifica GitHub Actions e os scripts shell
+pnpm ingest                   # corre o ingest com a cache HTTP local
+pnpm ingest:refresh           # corre o ingest sem a cache HTTP
+pnpm ingest:sync              # instala as dependências do ingest, incluindo o Ruff
+pnpm ingest:lint              # verifica e valida a formatação do Python
+pnpm ingest:lint:fix          # corrige e formata o Python
+pnpm ingest:format            # formata o Python
+pnpm dev                      # inicia o site em http://localhost:4321
+pnpm build                    # gera site/dist
+pnpm preview                  # pré-visualiza o site gerado
 ```
 
-As tarefas `mise //ingest:run` e `mise //ingest:refresh` instalam apenas as dependências Python de execução; `mise //ingest:sync` inclui também o Ruff. As tarefas do site instalam apenas as dependências JavaScript desse projeto. `mise //:install` prepara ambos os projetos por completo; o lint agregado instala apenas dependências de desenvolvimento. O `act` e os linters dos workflows são ferramentas das respetivas tarefas mise, instaladas apenas quando utilizadas.
+Para trabalhar apenas no site, usar `pnpm install --filter @faltas-parlamentares/site --frozen-lockfile`. Os comandos `pnpm --dir site lint` e `pnpm --dir site lint:fix` executam o Oxlint no site.
 
-O lint agregado também executa o jactionlint com o perfil `correctness` a partir da raiz. A tarefa instala o jactionlint e o ShellCheck através do mise para validar os blocos `run:` dos workflows.
+Os comandos `pnpm ingest` e `pnpm ingest:refresh` incluem uma instalação limitada às dependências Python de execução. No GitHub Actions, a instalação automática antes dos scripts fica desativada para respeitar esse filtro. Para voltar a usar os comandos individuais do Ruff depois de correr o ingest, executar `pnpm ingest:sync`. O lint agregado instala as ferramentas de desenvolvimento e usa o perfil `correctness` do jactionlint com o ShellCheck para validar os blocos `run:` dos workflows. O pnpm 12.27.0 instala o executável do jactionlint 2.7.0 sem o adicionar a `node_modules/.bin`, pelo que `lint:actions` chama o executável pelo seu caminho.
 
-Para validar os workflows localmente com Docker e `act` num Mac ARM64:
+Para validar os workflows localmente com Docker e `act` num Mac ARM64, instalar primeiro as dependências do workspace.
 
 ```bash
-mise run act -- push -W .github/workflows/lint.yml -P ubuntu-26.04=catthehacker/ubuntu:act-24.04 --container-architecture linux/arm64
-mise run act -- workflow_dispatch -W .github/workflows/ingest.yml -P ubuntu-26.04=catthehacker/ubuntu:act-24.04 --container-architecture linux/arm64
+pnpm exec act push --no-cache-server -W .github/workflows/lint.yml -P ubuntu-26.04=catthehacker/ubuntu:act-24.04 --container-architecture linux/arm64
+pnpm exec act workflow_dispatch --no-cache-server -W .github/workflows/ingest.yml -P ubuntu-26.04=catthehacker/ubuntu:act-24.04 --container-architecture linux/arm64
 ```
 
-O runner local usa Ubuntu 24.04; o GitHub Actions usa Ubuntu 26.04. A cache da ação mise fica desativada sob `act`, e o workflow de atualização não faz commit nem push nas execuções locais. Num host x64, usar `linux/amd64`.
+O runner local usa Ubuntu 24.04 e o GitHub Actions usa Ubuntu 26.04. O workflow de atualização só faz commit e push em execuções no GitHub na branch `main`. Num host x64, usar `linux/amd64`.
 
 Os JSON gerados pelo `ingest` são commitados para o repositório — o site não corre o ingest no build.
 
@@ -85,9 +56,9 @@ No Cloudflare Pages, definir `NODE_VERSION=26.14.0` nas configurações de produ
 
 Antes de atualizar o Node.js em `package.json` ou o `NODE_VERSION` no Cloudflare Pages, confirmar que existe um ficheiro com a versão exata no [catálogo do node-build no ramo `main`](https://github.com/nodenv/node-build/tree/main/share/node-build). Se a definição ainda não estiver nesse ramo, aguardar pela sua integração antes de atualizar.
 
-A versão do pnpm está em `package.json` e o lockfile em `pnpm-lock.yaml`, ambos na raiz. O workspace inclui `site/` e `ingest/`; o pnpm lê o projeto Python a partir de `ingest/pyproject.toml`, sem precisar de `ingest/package.json`. O mise define as tarefas do ingest; os atalhos `pnpm lint` e `pnpm ingest` delegam no mise. Uma instalação na raiz prepara ambos os projetos; o Python mantém o seu `ingest/pylock.toml` e a sua `ingest/.venv`. O pnpm seleciona o interpretador a partir de `ingest/.python-version`; `supportedArchitectures` define as plataformas do lockfile. O `ingest/pylock.toml` inclui Python 3.15 em macOS ARM64, Linux x64 (CI) e Linux ARM64 (act local). Após alterar dependências, executar `pnpm install --no-frozen-lockfile` na raiz e incluir os lockfiles no commit. Numa migração de uv, mover primeiro a antiga `.venv`: o pnpm não substitui ambientes criados por outras ferramentas. O Dependabot acompanha o `pyproject.toml` através do ecossistema `pip`; o lockfile deve ser regenerado nessas atualizações.
+A versão do pnpm está em `package.json` e o lockfile em `pnpm-lock.yaml`, ambos na raiz. O workspace inclui `site/` e `ingest/`; o pnpm lê o projeto Python a partir de `ingest/pyproject.toml`, sem precisar de `ingest/package.json`. Uma instalação na raiz prepara ambos os projetos; o Python mantém o seu `ingest/pylock.toml` e a sua `ingest/.venv`. O pnpm seleciona o interpretador a partir de `ingest/.python-version`; `supportedArchitectures` define as plataformas do lockfile. O `ingest/pylock.toml` inclui Python 3.15 em macOS ARM64, Linux x64 (CI) e Linux ARM64 (act local). Após alterar dependências, executar `pnpm install --no-frozen-lockfile` na raiz e incluir os lockfiles no commit. Numa migração de uv, mover primeiro a antiga `.venv`: o pnpm não substitui ambientes criados por outras ferramentas. O Dependabot acompanha o `pyproject.toml` através do ecossistema `pip`; o lockfile deve ser regenerado nessas atualizações.
 
-O `meta.json` guarda `checked_at` após cada execução bem-sucedida do ingest e `updated_at` quando o conteúdo dos dados muda. Uma execução sem alterações mantém `updated_at`, mas atualiza `checked_at`, originando um commit e uma publicação para mostrar a verificação mais recente. O rodapé apresenta estas datas no fuso horário de Lisboa; datas ainda não registadas aparecem como «não registada». Para verificar os dados diretamente na fonte, sem reutilizar a cache HTTP, usar `mise //ingest:refresh`, como no workflow diário.
+O `meta.json` guarda `checked_at` após cada execução bem-sucedida do ingest e `updated_at` quando o conteúdo dos dados muda. Uma execução sem alterações mantém `updated_at`, mas atualiza `checked_at`, originando um commit e uma publicação para mostrar a verificação mais recente. O rodapé apresenta estas datas no fuso horário de Lisboa; datas ainda não registadas aparecem como «não registada». Para verificar os dados diretamente na fonte, sem reutilizar a cache HTTP, usar `pnpm ingest:refresh`, como no workflow diário.
 
 O workflow **Update Python lockfile** corre automaticamente nos PRs do Dependabot que alteram `ingest/pyproject.toml`. Regenera o lockfile Python e faz commit apenas de `ingest/pylock.toml` no ramo do PR, usando o token automático do GitHub; não exige secrets adicionais. Após o commit, se os checks aguardarem aprovação, selecionar **Approve workflows to run** no PR. Para repetir manualmente, abrir **Actions → Update Python lockfile → Run workflow** e indicar o número do PR. A opção manual fica disponível depois de o workflow ser integrado no ramo predefinido.
 

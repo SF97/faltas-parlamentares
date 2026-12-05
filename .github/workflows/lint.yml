@@ -24,18 +24,11 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: ./.github/actions/read-mise-version
-        id: mise-version
-
-      - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
-          version: ${{ steps.mise-version.outputs.version }}
-          cache: ${{ !env.ACT }}
-          # Tasks activate their tools; avoid shadowing act's Node with an inactive shim.
-          add_shims_to_path: false
+          install: false
 
       - name: Lint
         env:
-          # Task-specific jactionlint and ShellCheck installs can use GitHub releases.
-          MISE_GITHUB_TOKEN: ${{ github.token }}
-        run: mise //:lint
+          PNPM_CONFIG_VERIFY_DEPS_BEFORE_RUN: 'false'
+        run: pnpm lint
