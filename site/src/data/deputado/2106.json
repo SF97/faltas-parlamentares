@@ -5,6 +5,20 @@
   "nome": "Regina Bastos",
   "sessoes": [
     {
+      "data": "2026-12-04",
+      "estado": "FQV",
+      "estado_label": "Falta ao Quórum de Votação",
+      "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
       "data": "2026-12-02",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -953,7 +967,8 @@
   "totais": {
     "AMP": 17,
     "FJ": 24,
-    "P": 94
+    "FQV": 1,
+    "P": 95
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }

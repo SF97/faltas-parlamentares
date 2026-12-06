@@ -5,6 +5,20 @@
   "nome": "Ricardo Dias Pinto",
   "sessoes": [
     {
+      "data": "2026-12-04",
+      "estado": "FQV",
+      "estado_label": "Falta ao Quórum de Votação",
+      "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "F",
+      "estado_label": "Falta",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
       "data": "2026-12-02",
       "estado": "FQV",
       "estado_label": "Falta ao Quórum de Votação",
@@ -952,9 +966,10 @@
   ],
   "totais": {
     "AMP": 7,
+    "F": 1,
     "FJ": 22,
-    "FQV": 1,
+    "FQV": 2,
     "P": 105
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }

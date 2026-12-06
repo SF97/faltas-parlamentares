@@ -5,17 +5,31 @@
   "nome": "André Pinotes Batista",
   "sessoes": [
     {
-      "data": "2026-12-02",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
+      "data": "2026-12-04",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
+      "data": "2026-12-02",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Doença",
       "reuniao_bid": 387553
     },
     {
       "data": "2026-11-25",
-      "estado": "F",
-      "estado_label": "Falta",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Assistência à família",
       "reuniao_bid": 387371
     },
     {
@@ -41,9 +55,9 @@
     },
     {
       "data": "2026-11-19",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Assistência à família",
       "reuniao_bid": 387367
     },
     {
@@ -952,10 +966,9 @@
   ],
   "totais": {
     "AMP": 10,
-    "F": 2,
-    "FJ": 20,
-    "FQV": 2,
-    "P": 101
+    "F": 1,
+    "FJ": 23,
+    "P": 103
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }

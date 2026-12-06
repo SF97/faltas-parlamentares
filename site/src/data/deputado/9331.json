@@ -5,10 +5,24 @@
   "nome": "Frederico Francisco",
   "sessoes": [
     {
-      "data": "2026-12-02",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
+      "data": "2026-12-04",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
+      "data": "2026-12-02",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Assistência à família",
       "reuniao_bid": 387553
     },
     {
@@ -952,9 +966,8 @@
   ],
   "totais": {
     "F": 1,
-    "FJ": 5,
-    "FQV": 1,
-    "P": 128
+    "FJ": 6,
+    "P": 130
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }

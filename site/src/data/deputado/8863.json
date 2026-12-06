@@ -5,6 +5,20 @@
   "nome": "Dulcineia Catarina Moura",
   "sessoes": [
     {
+      "data": "2026-12-04",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
       "data": "2026-12-02",
       "estado": "AMP",
       "estado_label": "Ausência em Missão Parlamentar (AMP)",
@@ -951,10 +965,10 @@
     }
   ],
   "totais": {
-    "AMP": 7,
+    "AMP": 8,
     "FJ": 12,
     "FQV": 1,
-    "P": 115
+    "P": 116
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }

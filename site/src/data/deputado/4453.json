@@ -5,6 +5,20 @@
   "nome": "Pedro Delgado Alves",
   "sessoes": [
     {
+      "data": "2026-12-04",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
       "data": "2026-12-02",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -953,8 +967,8 @@
   "totais": {
     "AMP": 2,
     "FJ": 6,
-    "P": 126,
+    "P": 128,
     "PNO": 1
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }

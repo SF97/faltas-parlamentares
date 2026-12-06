@@ -12,10 +12,24 @@
   "nome": "Paulo Lopes Marcelo",
   "sessoes": [
     {
-      "data": "2026-12-02",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
+      "data": "2026-12-04",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Parlamentar",
+      "reuniao_bid": 387554
+    },
+    {
+      "data": "2026-12-02",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Parlamentar",
       "reuniao_bid": 387553
     },
     {
@@ -952,9 +966,8 @@
   ],
   "totais": {
     "AMP": 2,
-    "FJ": 16,
-    "FQV": 1,
-    "P": 115
+    "FJ": 18,
+    "P": 116
   },
-  "total_reunioes": 134
+  "total_reunioes": 136
 }

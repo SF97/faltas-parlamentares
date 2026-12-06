@@ -5,6 +5,20 @@
   "nome": "José Dotti",
   "sessoes": [
     {
+      "data": "2026-12-04",
+      "estado": "FQV",
+      "estado_label": "Falta ao Quórum de Votação",
+      "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
       "data": "2026-12-02",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -953,7 +967,8 @@
   "totais": {
     "AMP": 1,
     "FJ": 10,
-    "P": 124
+    "FQV": 1,
+    "P": 125
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }

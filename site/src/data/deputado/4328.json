@@ -5,6 +5,20 @@
   "nome": "Maurício Marques",
   "sessoes": [
     {
+      "data": "2026-12-04",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
       "data": "2026-12-02",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -951,10 +965,10 @@
     }
   ],
   "totais": {
-    "AMP": 15,
+    "AMP": 17,
     "FJ": 3,
     "P": 116,
     "PNO": 1
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }

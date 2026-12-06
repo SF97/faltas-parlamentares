@@ -5,6 +5,20 @@
   "nome": "Paula Cardoso",
   "sessoes": [
     {
+      "data": "2026-12-04",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387556
+    },
+    {
+      "data": "2026-12-03",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387554
+    },
+    {
       "data": "2026-12-02",
       "estado": "AMP",
       "estado_label": "Ausência em Missão Parlamentar (AMP)",
@@ -951,9 +965,9 @@
     }
   ],
   "totais": {
-    "AMP": 19,
+    "AMP": 21,
     "FJ": 5,
     "P": 111
   },
-  "total_reunioes": 135
+  "total_reunioes": 137
 }
