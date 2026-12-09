@@ -6,9 +6,9 @@
   "sessoes": [
     {
       "data": "2026-12-04",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Parlamentar",
       "reuniao_bid": 387556
     },
     {
@@ -966,8 +966,7 @@
   ],
   "totais": {
     "AMP": 3,
-    "FJ": 3,
-    "FQV": 1,
+    "FJ": 4,
     "P": 129,
     "PNO": 1
   },

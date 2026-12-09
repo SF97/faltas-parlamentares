@@ -6,23 +6,23 @@
   "sessoes": [
     {
       "data": "2026-12-04",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387556
     },
     {
       "data": "2026-12-03",
-      "estado": "F",
-      "estado_label": "Falta",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387554
     },
     {
       "data": "2026-12-02",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387553
     },
     {
@@ -966,9 +966,7 @@
   ],
   "totais": {
     "AMP": 27,
-    "F": 1,
-    "FJ": 18,
-    "FQV": 2,
+    "FJ": 21,
     "P": 89
   },
   "total_reunioes": 137
