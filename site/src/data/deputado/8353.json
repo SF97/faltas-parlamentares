@@ -5,6 +5,13 @@
   "nome": "José Carvalho",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -967,8 +974,8 @@
   "totais": {
     "AMP": 2,
     "FJ": 3,
-    "P": 130,
+    "P": 131,
     "PNO": 2
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

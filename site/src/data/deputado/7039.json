@@ -5,6 +5,13 @@
   "nome": "Liliana Sousa",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -553,7 +560,7 @@
   ],
   "totais": {
     "FJ": 1,
-    "P": 77
+    "P": 78
   },
-  "total_reunioes": 78
+  "total_reunioes": 79
 }

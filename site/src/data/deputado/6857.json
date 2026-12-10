@@ -5,6 +5,13 @@
   "nome": "Hugo Patrício Oliveira",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "F",
+      "estado_label": "Falta",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -966,8 +973,9 @@
   ],
   "totais": {
     "AMP": 21,
+    "F": 1,
     "FJ": 4,
     "P": 112
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

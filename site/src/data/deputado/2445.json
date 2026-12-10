@@ -5,9 +5,16 @@
   "nome": "Tiago Barbosa Ribeiro",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
       "reuniao_bid": 387556
     },
@@ -965,8 +972,7 @@
     }
   ],
   "totais": {
-    "FQV": 1,
-    "P": 136
+    "P": 138
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

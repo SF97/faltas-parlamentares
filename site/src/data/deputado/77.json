@@ -18,6 +18,13 @@
   "nome": "José Cesário",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "F",
+      "estado_label": "Falta",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "FJ",
       "estado_label": "Falta Justificada (FJ)",
@@ -972,8 +979,9 @@
   ],
   "totais": {
     "AMP": 15,
+    "F": 1,
     "FJ": 31,
     "P": 90
   },
-  "total_reunioes": 136
+  "total_reunioes": 137
 }

@@ -30,6 +30,13 @@
   "nome": "Miguel Rangel",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "F",
+      "estado_label": "Falta",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "FQV",
       "estado_label": "Falta ao Quórum de Votação",
@@ -836,9 +843,10 @@
     }
   ],
   "totais": {
+    "F": 1,
     "FJ": 10,
     "FQV": 1,
     "P": 104
   },
-  "total_reunioes": 115
+  "total_reunioes": 116
 }

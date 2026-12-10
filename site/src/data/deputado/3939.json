@@ -24,6 +24,13 @@
   "nome": "Hernâni Loureiro",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -586,7 +593,7 @@
   ],
   "totais": {
     "AMP": 3,
-    "P": 77
+    "P": 78
   },
-  "total_reunioes": 80
+  "total_reunioes": 81
 }

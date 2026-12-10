@@ -5,6 +5,13 @@
   "nome": "Paula Santos",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -968,8 +975,8 @@
     "AMP": 3,
     "F": 1,
     "FI": 1,
-    "P": 130,
+    "P": 131,
     "PNO": 2
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

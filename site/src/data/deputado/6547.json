@@ -18,6 +18,13 @@
   "nome": "Cristina Rodrigues",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -979,7 +986,7 @@
   ],
   "totais": {
     "FJ": 12,
-    "P": 125
+    "P": 126
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

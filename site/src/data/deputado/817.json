@@ -5,6 +5,13 @@
   "nome": "Alfredo Maia",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -969,8 +976,8 @@
     "F": 1,
     "FI": 1,
     "FJ": 11,
-    "P": 118,
+    "P": 119,
     "PNO": 1
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

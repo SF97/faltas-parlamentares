@@ -12,6 +12,13 @@
   "nome": "Eva Brás Pinho",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -974,8 +981,8 @@
   "totais": {
     "AMP": 4,
     "FJ": 9,
-    "P": 119,
+    "P": 120,
     "PNO": 5
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

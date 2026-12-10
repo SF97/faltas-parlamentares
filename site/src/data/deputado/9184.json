@@ -5,6 +5,13 @@
   "nome": "Bárbara do Amaral Correia",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -967,7 +974,7 @@
   "totais": {
     "AMP": 7,
     "FJ": 4,
-    "P": 126
+    "P": 127
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

@@ -5,6 +5,13 @@
   "nome": "Carlos Silva Santiago",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "AMP",
       "estado_label": "Ausência em Missão Parlamentar (AMP)",
@@ -967,7 +974,7 @@
   "totais": {
     "AMP": 18,
     "FJ": 7,
-    "P": 112
+    "P": 113
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }

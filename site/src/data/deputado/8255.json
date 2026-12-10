@@ -12,6 +12,13 @@
   "nome": "António Carneiro",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -784,7 +791,7 @@
   ],
   "totais": {
     "FJ": 3,
-    "P": 107
+    "P": 108
   },
-  "total_reunioes": 110
+  "total_reunioes": 111
 }

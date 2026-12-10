@@ -18,6 +18,13 @@
   "nome": "André Ventura",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -916,7 +923,7 @@
   ],
   "totais": {
     "FJ": 28,
-    "P": 100
+    "P": 101
   },
-  "total_reunioes": 128
+  "total_reunioes": 129
 }

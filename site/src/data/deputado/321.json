@@ -24,6 +24,13 @@
   "nome": "Francisco José Martins",
   "sessoes": [
     {
+      "data": "2026-12-09",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387558
+    },
+    {
       "data": "2026-12-04",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -984,8 +991,8 @@
     }
   ],
   "totais": {
-    "P": 135,
+    "P": 136,
     "PNO": 2
   },
-  "total_reunioes": 137
+  "total_reunioes": 138
 }
