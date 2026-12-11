@@ -5,6 +5,20 @@
   "nome": "Manuela Carvalho",
   "sessoes": [
     {
+      "data": "2026-12-11",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387374
+    },
+    {
+      "data": "2026-12-10",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387559
+    },
+    {
       "data": "2026-12-09",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -973,8 +987,8 @@
   ],
   "totais": {
     "AMP": 1,
-    "P": 136,
+    "P": 138,
     "PNO": 1
   },
-  "total_reunioes": 138
+  "total_reunioes": 140
 }

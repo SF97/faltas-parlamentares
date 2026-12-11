@@ -5,6 +5,20 @@
   "nome": "Bernardo Pessanha",
   "sessoes": [
     {
+      "data": "2026-12-11",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387374
+    },
+    {
+      "data": "2026-12-10",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Motivo justificado",
+      "reuniao_bid": 387559
+    },
+    {
       "data": "2026-12-09",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -973,8 +987,8 @@
   ],
   "totais": {
     "AMP": 11,
-    "FJ": 11,
-    "P": 116
+    "FJ": 12,
+    "P": 117
   },
-  "total_reunioes": 138
+  "total_reunioes": 140
 }

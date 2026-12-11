@@ -12,6 +12,20 @@
   "nome": "Carlos Alberto Gonçalves",
   "sessoes": [
     {
+      "data": "2026-12-11",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387374
+    },
+    {
+      "data": "2026-12-10",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387559
+    },
+    {
       "data": "2026-12-09",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -980,7 +994,7 @@
   ],
   "totais": {
     "FJ": 9,
-    "P": 129
+    "P": 131
   },
-  "total_reunioes": 138
+  "total_reunioes": 140
 }

@@ -5,6 +5,20 @@
   "nome": "Irene Costa",
   "sessoes": [
     {
+      "data": "2026-12-11",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387374
+    },
+    {
+      "data": "2026-12-10",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387559
+    },
+    {
       "data": "2026-12-09",
       "estado": "F",
       "estado_label": "Falta",
@@ -975,8 +989,8 @@
     "AMP": 3,
     "F": 1,
     "FJ": 6,
-    "P": 127,
+    "P": 129,
     "PNO": 1
   },
-  "total_reunioes": 138
+  "total_reunioes": 140
 }

@@ -18,9 +18,23 @@
   "nome": "José Cesário",
   "sessoes": [
     {
+      "data": "2026-12-11",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387374
+    },
+    {
+      "data": "2026-12-10",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387559
+    },
+    {
       "data": "2026-12-09",
-      "estado": "F",
-      "estado_label": "Falta",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
       "motivo": null,
       "reuniao_bid": 387558
     },
@@ -978,10 +992,9 @@
     }
   ],
   "totais": {
-    "AMP": 15,
-    "F": 1,
+    "AMP": 18,
     "FJ": 31,
     "P": 90
   },
-  "total_reunioes": 137
+  "total_reunioes": 139
 }

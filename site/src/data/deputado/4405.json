@@ -5,6 +5,20 @@
   "nome": "João Torres",
   "sessoes": [
     {
+      "data": "2026-12-11",
+      "estado": "F",
+      "estado_label": "Falta",
+      "motivo": null,
+      "reuniao_bid": 387374
+    },
+    {
+      "data": "2026-12-10",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387559
+    },
+    {
       "data": "2026-12-09",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -13,9 +27,9 @@
     },
     {
       "data": "2026-12-04",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Doença",
       "reuniao_bid": 387556
     },
     {
@@ -973,10 +987,9 @@
   ],
   "totais": {
     "AMP": 20,
-    "F": 1,
-    "FJ": 8,
-    "FQV": 1,
-    "P": 108
+    "F": 2,
+    "FJ": 9,
+    "P": 109
   },
-  "total_reunioes": 138
+  "total_reunioes": 140
 }

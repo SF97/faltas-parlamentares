@@ -5,6 +5,20 @@
   "nome": "Sandra Ribeiro",
   "sessoes": [
     {
+      "data": "2026-12-11",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387374
+    },
+    {
+      "data": "2026-12-10",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387559
+    },
+    {
       "data": "2026-12-09",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -974,7 +988,7 @@
   "totais": {
     "AMP": 2,
     "FJ": 1,
-    "P": 135
+    "P": 137
   },
-  "total_reunioes": 138
+  "total_reunioes": 140
 }
