@@ -16,7 +16,7 @@ Os dados vêm das páginas oficiais de [presenças em reuniões plenárias](http
 
 ## Desenvolvimento
 
-Instalar o [pnpm](https://pnpm.io/installation). O `package.json` define a versão do pnpm e o intervalo de versões do Node.js. O pnpm descarrega as versões necessárias de acordo com a política de idade mínima e gere o ambiente Python do ingest. Para usar também o comando `node` diretamente na shell, pode instalar o binário global com `pnpm runtime set node 26.14.0 --global`.
+Instalar o [pnpm](https://pnpm.io/installation). O `package.json` define a versão do pnpm e o intervalo de versões do Node.js. O pnpm descarrega as versões necessárias de acordo com a política de idade mínima e gere o ambiente Python do ingest. Para usar também o comando `node` diretamente na shell, pode instalar o binário global com `pnpm runtime set node 26.15.0 --global`.
 
 A partir da raiz do repositório, preparar o workspace e executar os comandos necessários.
 
@@ -37,7 +37,7 @@ pnpm preview                  # pré-visualiza o site gerado
 
 Para trabalhar apenas no site, usar `pnpm install --filter @faltas-parlamentares/site --frozen-lockfile`. Os comandos `pnpm --dir site lint` e `pnpm --dir site lint:fix` executam o Oxlint no site.
 
-Os comandos `pnpm ingest` e `pnpm ingest:refresh` incluem uma instalação limitada às dependências Python de execução. No GitHub Actions, a instalação automática antes dos scripts fica desativada para respeitar esse filtro. Para voltar a usar os comandos individuais do Ruff depois de correr o ingest, executar `pnpm ingest:sync`. O lint agregado instala as ferramentas de desenvolvimento e usa o perfil `correctness` do jactionlint com o ShellCheck para validar os blocos `run:` dos workflows. O pnpm 12.27.0 instala o executável do jactionlint 2.7.0 sem o adicionar a `node_modules/.bin`, pelo que `lint:actions` chama o executável pelo seu caminho.
+Os comandos `pnpm ingest` e `pnpm ingest:refresh` incluem uma instalação limitada às dependências Python de execução. No GitHub Actions, a instalação automática antes dos scripts fica desativada para respeitar esse filtro. Para voltar a usar os comandos individuais do Ruff depois de correr o ingest, executar `pnpm ingest:sync`. O lint agregado instala as ferramentas de desenvolvimento e usa o perfil `correctness` do jactionlint com o ShellCheck para validar os blocos `run:` dos workflows.
 
 Para validar os workflows localmente com Docker e `act` num Mac ARM64, instalar primeiro as dependências do workspace.
 
@@ -52,7 +52,7 @@ Os JSON gerados pelo `ingest` são commitados para o repositório — o site nã
 
 Para publicar a partir da raiz, usar `pnpm build` como comando de build e `site/dist` como diretório de saída.
 
-No Cloudflare Pages, definir `NODE_VERSION=26.14.0` nas configurações de produção e de pré-visualização.
+No Cloudflare Pages, definir `NODE_VERSION=26.15.0` nas configurações de produção e de pré-visualização.
 
 Antes de atualizar o Node.js em `package.json` ou o `NODE_VERSION` no Cloudflare Pages, confirmar que existe um ficheiro com a versão exata no [catálogo do node-build no ramo `main`](https://github.com/nodenv/node-build/tree/main/share/node-build). Se a definição ainda não estiver nesse ramo, aguardar pela sua integração antes de atualizar.
 

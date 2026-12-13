@@ -3,6 +3,9 @@ packages:
   - ingest
 python:
   enabled: true
+overrides:
+  # SVGO 4 and css-select 6 still request the vulnerable 7.x series.
+  'css-what@7': '8.1.0'
 supportedArchitectures:
   - darwin-arm64
   - linux-x64-manylinux_2_28
