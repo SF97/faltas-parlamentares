@@ -5,6 +5,13 @@
   "nome": "Dália Miranda",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -13,9 +20,9 @@
     },
     {
       "data": "2026-12-10",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Parlamentar",
       "reuniao_bid": 387559
     },
     {
@@ -987,10 +994,9 @@
   ],
   "totais": {
     "AMP": 1,
-    "FJ": 2,
-    "FQV": 1,
-    "P": 134,
+    "FJ": 3,
+    "P": 135,
     "PNO": 2
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

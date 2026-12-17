@@ -5,24 +5,31 @@
   "nome": "Hernâni Dias",
   "sessoes": [
     {
-      "data": "2026-12-11",
-      "estado": "F",
-      "estado_label": "Falta",
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
+      "data": "2026-12-11",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387374
     },
     {
       "data": "2026-12-10",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387559
     },
     {
       "data": "2026-12-09",
-      "estado": "F",
-      "estado_label": "Falta",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387558
     },
     {
@@ -987,11 +994,9 @@
   ],
   "totais": {
     "AMP": 5,
-    "F": 2,
-    "FJ": 2,
-    "FQV": 1,
-    "P": 129,
+    "FJ": 5,
+    "P": 130,
     "PNO": 1
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

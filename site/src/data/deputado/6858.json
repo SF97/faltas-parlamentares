@@ -5,6 +5,13 @@
   "nome": "Diogo Pacheco de Amorim",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "F",
       "estado_label": "Falta",
@@ -989,7 +996,7 @@
     "F": 2,
     "FJ": 18,
     "FQV": 1,
-    "P": 119
+    "P": 120
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

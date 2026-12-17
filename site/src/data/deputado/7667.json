@@ -12,6 +12,13 @@
   "nome": "Liliana Fidalgo",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -806,7 +813,7 @@
   "totais": {
     "FJ": 6,
     "FQV": 1,
-    "P": 106
+    "P": 107
   },
-  "total_reunioes": 113
+  "total_reunioes": 114
 }

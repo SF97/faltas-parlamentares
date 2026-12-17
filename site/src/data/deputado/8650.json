@@ -12,10 +12,17 @@
   "nome": "Martim Syder",
   "sessoes": [
     {
-      "data": "2026-12-11",
-      "estado": "F",
-      "estado_label": "Falta",
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
+      "data": "2026-12-11",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387374
     },
     {
@@ -994,9 +1001,8 @@
   ],
   "totais": {
     "AMP": 6,
-    "F": 1,
-    "FJ": 6,
-    "P": 127
+    "FJ": 7,
+    "P": 128
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

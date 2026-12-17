@@ -5,6 +5,13 @@
   "nome": "Emídio Guerreiro",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -987,7 +994,7 @@
   ],
   "totais": {
     "FJ": 6,
-    "P": 134
+    "P": 135
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

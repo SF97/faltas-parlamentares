@@ -5,6 +5,13 @@
   "nome": "Sandra Pereira",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "F",
       "estado_label": "Falta",
@@ -989,8 +996,8 @@
     "AMP": 7,
     "F": 1,
     "FJ": 15,
-    "P": 114,
+    "P": 115,
     "PNO": 3
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

@@ -12,6 +12,13 @@
   "nome": "Ana Isabel Ferreira",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -994,8 +1001,8 @@
   ],
   "totais": {
     "FJ": 5,
-    "P": 134,
+    "P": 135,
     "PNO": 1
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

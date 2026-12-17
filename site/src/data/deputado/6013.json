@@ -5,6 +5,13 @@
   "nome": "Hugo Costa",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -988,7 +995,7 @@
   "totais": {
     "AMP": 4,
     "FJ": 6,
-    "P": 130
+    "P": 131
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

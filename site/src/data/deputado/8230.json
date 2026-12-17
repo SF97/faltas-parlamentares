@@ -5,6 +5,13 @@
   "nome": "André Rijo",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -989,8 +996,8 @@
     "AMP": 1,
     "FJ": 1,
     "FQV": 1,
-    "P": 132,
+    "P": 133,
     "PNO": 5
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

@@ -5,9 +5,16 @@
   "nome": "José Carlos Barbosa",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
-      "estado": "F",
-      "estado_label": "Falta",
+      "estado": "P",
+      "estado_label": "Presença (P)",
       "motivo": null,
       "reuniao_bid": 387374
     },
@@ -987,8 +994,7 @@
   ],
   "totais": {
     "AMP": 1,
-    "F": 1,
-    "P": 138
+    "P": 140
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

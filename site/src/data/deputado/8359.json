@@ -5,6 +5,13 @@
   "nome": "José Dias Fernandes",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -988,7 +995,7 @@
   "totais": {
     "F": 1,
     "FJ": 19,
-    "P": 120
+    "P": 121
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }

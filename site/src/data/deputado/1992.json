@@ -5,6 +5,13 @@
   "nome": "Pedro Roque",
   "sessoes": [
     {
+      "data": "2026-12-16",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387560
+    },
+    {
       "data": "2026-12-11",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -986,9 +993,9 @@
     }
   ],
   "totais": {
-    "AMP": 33,
+    "AMP": 34,
     "FJ": 7,
     "P": 100
   },
-  "total_reunioes": 140
+  "total_reunioes": 141
 }
