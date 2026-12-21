@@ -16,7 +16,7 @@ Os dados vêm das páginas oficiais de [presenças em reuniões plenárias](http
 
 ## Desenvolvimento
 
-Instalar o [pnpm](https://pnpm.io/installation). O `package.json` define a versão do pnpm e o intervalo de versões do Node.js. O pnpm descarrega as versões necessárias de acordo com a política de idade mínima e gere o ambiente Python do ingest. Para usar também o comando `node` diretamente na shell, pode instalar o binário global com `pnpm runtime set node 26.15.0 --global`.
+Instalar o [pnpm](https://pnpm.io/installation). O `package.json` define a versão do pnpm e o intervalo de versões do Node.js. O pnpm descarrega as versões necessárias de acordo com a política de idade mínima e gere o ambiente Python do ingest. Para usar também o comando `node` diretamente na shell, pode instalar o binário global com `pnpm runtime set node 26.15.1 --global`.
 
 A partir da raiz do repositório, preparar o workspace e executar os comandos necessários.
 
@@ -52,7 +52,7 @@ Os JSON gerados pelo `ingest` são commitados para o repositório — o site nã
 
 Para publicar a partir da raiz, usar `pnpm build` como comando de build e `site/dist` como diretório de saída.
 
-No Cloudflare Pages, definir `NODE_VERSION=26.15.0` nas configurações de produção e de pré-visualização.
+No Cloudflare Pages, definir `NODE_VERSION=26.15.1` nas configurações de produção e de pré-visualização.
 
 Antes de atualizar o Node.js em `package.json` ou o `NODE_VERSION` no Cloudflare Pages, confirmar que existe um ficheiro com a versão exata no [catálogo do node-build no ramo `main`](https://github.com/nodenv/node-build/tree/main/share/node-build). Se a definição ainda não estiver nesse ramo, aguardar pela sua integração antes de atualizar.
 
