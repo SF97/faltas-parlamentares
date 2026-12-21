@@ -52,9 +52,9 @@ Os JSON gerados pelo `ingest` são commitados para o repositório — o site nã
 
 Para publicar a partir da raiz, usar `pnpm build` como comando de build e `site/dist` como diretório de saída.
 
-No Cloudflare Pages, definir `NODE_VERSION=26.15.1` nas configurações de produção e de pré-visualização.
+No Cloudflare Pages, deixar `NODE_VERSION` por definir em produção e nas pré-visualizações. O Cloudflare Pages usa a versão predefinida do Node.js para iniciar o ambiente de build. Para executar `pnpm build`, o pnpm usa a versão do Node.js registada em `pnpm-lock.yaml`, dentro do intervalo definido em `devEngines.runtime` no `package.json` da raiz.
 
-Antes de atualizar o Node.js em `package.json` ou o `NODE_VERSION` no Cloudflare Pages, confirmar que existe um ficheiro com a versão exata no [catálogo do node-build no ramo `main`](https://github.com/nodenv/node-build/tree/main/share/node-build). Se a definição ainda não estiver nesse ramo, aguardar pela sua integração antes de atualizar.
+As atualizações de segurança do Node.js do projeto continuam a exigir a atualização do `package.json` e do lockfile. Para confirmar a versão usada pelo projeto, executar `pnpm exec node --version` após a instalação.
 
 A versão do pnpm está em `package.json` e o lockfile em `pnpm-lock.yaml`, ambos na raiz. O workspace inclui `site/` e `ingest/`; o pnpm lê o projeto Python a partir de `ingest/pyproject.toml`, sem precisar de `ingest/package.json`. Uma instalação na raiz prepara ambos os projetos; o Python mantém o seu `ingest/pylock.toml` e a sua `ingest/.venv`. O pnpm seleciona o interpretador a partir de `ingest/.python-version`; `supportedArchitectures` define as plataformas do lockfile. O `ingest/pylock.toml` inclui Python 3.15 em macOS ARM64, Linux x64 (CI) e Linux ARM64 (act local). Após alterar dependências, executar `pnpm install --no-frozen-lockfile` na raiz e incluir os lockfiles no commit. Numa migração de uv, mover primeiro a antiga `.venv`: o pnpm não substitui ambientes criados por outras ferramentas. O Dependabot acompanha o `pyproject.toml` através do ecossistema `pip`; o lockfile deve ser regenerado nessas atualizações.
 
