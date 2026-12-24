@@ -17,7 +17,7 @@ export async function getStaticPaths() {
 }
 
 type Sessao = { data: string; reuniao_bid: number; estado: string; estado_label: string; motivo: string | null };
-type Evento = { data: string; tipo: "entrada" | "saida"; motivo: string; contraparte: string };
+type Evento = { origem: "parlamento" | "inferida"; data: string; tipo: "entrada" | "saida"; motivo: string; contraparte: string };
 type DeputadoDetail = {
 	bid: number;
 	nome: string;
@@ -28,7 +28,7 @@ type DeputadoDetail = {
 	sessoes: Sessao[];
 };
 
-const eventoFrase = (e: Evento, nome: string) => {
+const eventoFrase = (e: Evento) => {
 	if (e.tipo === "entrada") {
 		return e.motivo === "Cessação"
 			? `Entrou para o lugar de ${e.contraparte}, que cessou o mandato.`
@@ -36,6 +36,7 @@ const eventoFrase = (e: Evento, nome: string) => {
 				? `Retomou o mandato, substituindo ${e.contraparte}.`
 				: `Substituiu ${e.contraparte} (${e.motivo.toLowerCase()}).`;
 	}
+	if (e.motivo === "Termo da suspensão") return `Deixou o lugar quando ${e.contraparte} retomou o mandato.`;
 	return e.motivo === "Cessação"
 		? `Cessou o mandato; o lugar passou para ${e.contraparte}.`
 		: `Suspendeu o mandato; ${e.contraparte} tomou o lugar.`;
@@ -75,13 +76,14 @@ const desc = `${detail.nome} (${detail.gp}), XVII Legislatura: ${fi} ${fi === 1 
 			<h2>Alterações à composição</h2>
 			<table>
 				<thead>
-					<tr><th>Data</th><th>Evento</th></tr>
+					<tr><th>Data</th><th>Evento</th><th>Origem</th></tr>
 				</thead>
 				<tbody>
 					{detail.eventos.map((e) => (
 						<tr>
 							<td>{e.data}</td>
-							<td>{eventoFrase(e, detail.nome)}</td>
+							<td>{eventoFrase(e)}</td>
+							<td><a href={`${base}/metodologia#substituicoes`}>{e.origem === "inferida" ? "Inferida" : "Parlamento"}</a></td>
 						</tr>
 					))}
 				</tbody>

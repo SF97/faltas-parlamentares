@@ -5,12 +5,14 @@
       "contraparte": "Flávio Martins",
       "data": "2025-06-03",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Flávio Martins",
       "data": "2025-06-05",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],

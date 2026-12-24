@@ -5,12 +5,14 @@
       "contraparte": "Maria Begonha",
       "data": "2026-08-26",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Maria Begonha",
       "data": "2026-09-30",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],

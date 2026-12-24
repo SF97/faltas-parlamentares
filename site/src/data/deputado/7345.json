@@ -5,12 +5,14 @@
       "contraparte": "Darlene Costa",
       "data": "2026-01-12",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Darlene Costa",
       "data": "2026-01-13",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],

@@ -5,12 +5,14 @@
       "contraparte": "Sofia Canha",
       "data": "2025-06-03",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Sofia Canha",
       "data": "2025-11-02",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],

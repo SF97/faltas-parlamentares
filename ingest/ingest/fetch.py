@@ -10,10 +10,13 @@ import httpx
 
 CACHE_DIR = Path(__file__).resolve().parents[1] / ".cache" / "http"
 NO_CACHE = os.environ.get("FALTAS_NO_CACHE") == "1"
-BASE_URL = "https://www.parlamento.pt"
+DATA_URL = (
+    "https://app.parlamento.pt/webutils/docs/doc.txt?"
+    "path=8d11ff6b-a4b2-46f0-8ae6-858bbc9aa9e1&fich=OrgaoComposicaoXVII_json.txt&Inline=true"
+)
 HEADERS = {
     "User-Agent": "faltas-parlamentares-ingest (+https://github.com/SF97/faltas-parlamentares)",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9",
+    "Accept": "application/json,text/plain,*/*;q=0.5",
     "Accept-Language": "pt-PT,pt;q=0.9,en;q=0.8",
 }
 
@@ -31,7 +34,7 @@ def fetch(url: str, *, cache: bool = True) -> str:
     use_cache = cache and not NO_CACHE
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     key = hashlib.sha256(url.encode()).hexdigest()[:20]
-    cached = CACHE_DIR / f"{key}.html"
+    cached = CACHE_DIR / f"{key}.json"
     if use_cache and cached.exists():
         return cached.read_text(encoding="utf-8")
 
@@ -40,7 +43,7 @@ def fetch(url: str, *, cache: bool = True) -> str:
         try:
             r = client().get(url)
             r.raise_for_status()
-            text = r.text
+            text = r.content.decode("utf-8-sig")
             cached.write_text(text, encoding="utf-8")
             return text
         except httpx.HTTPError as error:

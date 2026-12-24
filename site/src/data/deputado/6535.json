@@ -5,12 +5,14 @@
       "contraparte": "Luís Gonçalves Pereira",
       "data": "2026-01-01",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Luís Gonçalves Pereira",
       "data": "2026-02-09",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],

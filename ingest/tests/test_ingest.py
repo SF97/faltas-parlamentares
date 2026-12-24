@@ -7,12 +7,8 @@ from unittest.mock import patch
 import httpx
 
 from ingest import fetch, main
-from ingest.parse import (
-    AttendanceEntry,
-    RosterEntry,
-    parse_attendance,
-    parse_session_roster,
-)
+from ingest.alteracoes import infer_changes, substitutions
+from ingest.parse import ROSTER_SESSION_BID, parse_plenary
 
 
 class FetchTests(unittest.TestCase):
@@ -54,45 +50,117 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(self.sleep.call_count, 5)
 
 
+def member(i, *states):
+    return {
+        "DepNomeParlamentar": f"Nome {i}",
+        "DepCadId": float(i),
+        "DepCPDes": "Braga",
+        "DepGP": [{"gpDtInicio": "2025-06-03", "gpDtFim": None, "gpSigla": "GP"}],
+        "DepSituacao": [{"sioDtInicio": day, "sioDes": state} for day, state in states],
+    }
+
+
+def plenary():
+    people = [member(i) for i in range(1, 231)]
+    rows = [
+        {
+            "nomeDeputado": d["DepNomeParlamentar"],
+            "siglaGrupo": "GP",
+            "siglaFalta": "PR",
+            "motivoFalta": None,
+        }
+        for d in people
+    ]
+    return {
+        "DetalheOrgao": {"siglaLegislatura": "XVII"},
+        "Composicao": people,
+        "Reunioes": [
+            {
+                "Reuniao": {"reuId": ROSTER_SESSION_BID},
+                "Presencas": {"dtReuniao": "2026-01-21", "presencas": rows},
+            }
+        ],
+    }
+
+
 class AttendanceTests(unittest.TestCase):
-    def test_attendance_and_reason(self):
-        status = '<span id="lblPresenca">Falta Justificada (FJ)</span>'
-        attendance = (
-            '<a href="DetalheReuniaoPlenaria.aspx?BID=42">2026-01-21</a>' + status
-        )
-        roster = (
-            '<a href="Biografia.aspx?BID=10">Ana</a><span id="lblGP">GP</span>'
-            + status
-            + '<span id="lblMotivo">Doença</span>'
-        )
+    def test_mapping_and_fixed_roster(self):
+        data = plenary()
+        data["Composicao"].append(member(231))
+        rows = data["Reunioes"][0]["Presencas"]["presencas"]
+        for row, raw in zip(
+            rows, ["PR", "ME", "MP", "FJ", "QVJ", "FAJ", "QV", "FA", "FI", "PNO"]
+        ):
+            row["siglaFalta"] = raw
+        rows[3]["motivoFalta"] = "Doença"
+        roster, records = parse_plenary(data, {})
+        self.assertEqual(len(roster), 230)
+        self.assertNotIn(231, records)
         self.assertEqual(
-            parse_attendance(attendance),
-            [AttendanceEntry(42, "2026-01-21", "Falta Justificada (FJ)")],
+            [records[i][0]["estado"] for i in range(1, 11)],
+            ["P", "AMP", "AMP", "FJ", "FJ", "FJ", "FQV", "F", "FI", "PNO"],
         )
+        self.assertEqual(records[4][0]["motivo"], "Doença")
+
+    def test_invalid_inputs(self):
+        for case in ("name", "duplicate", "unknown", "missing"):
+            with self.subTest(case=case):
+                data = plenary()
+                rows = data["Reunioes"][0]["Presencas"]["presencas"]
+                if case == "name":
+                    data["Composicao"].append(member(1))
+                if case == "duplicate":
+                    rows[1] = rows[0]
+                if case == "unknown":
+                    rows[0]["siglaFalta"] = "?"
+                if case == "missing":
+                    rows.pop()
+                with self.assertRaises(ValueError):
+                    parse_plenary(data, {})
+
+    def test_one_request_and_no_writes_on_lost_meeting(self):
+        with (
+            TemporaryDirectory() as directory,
+            patch.object(main, "SITE_DATA", Path(directory)),
+            patch.object(
+                main, "fetch", return_value=json.dumps({"Plenario": plenary()})
+            ) as request,
+        ):
+            path = Path(directory) / "deputado"
+            path.mkdir()
+            (path / "1.json").write_text('{"sessoes":[{"reuniao_bid":123}]}')
+            before = main.data_snapshot()
+            with self.assertRaisesRegex(ValueError, "incompletas"):
+                main.main()
+            request.assert_called_once_with(fetch.DATA_URL)
+            self.assertEqual(main.data_snapshot(), before)
+
+
+class SubstitutionTests(unittest.TestCase):
+    def test_baseline_and_return(self):
+        people = [
+            member(1, ("2026-11-26", "Suspenso(Eleito)"), ("2026-12-01", "Efetivo")),
+            member(2, ("2026-11-26", "Efetivo Temporário"), ("2026-12-01", "Suplente")),
+        ]
+        events, pending = substitutions(people)
+        self.assertFalse(pending)
+        self.assertEqual(len(events), 97)
+        self.assertEqual(sum(e.origem == "parlamento" for e in events), 96)
         self.assertEqual(
-            parse_session_roster(roster),
-            [RosterEntry(10, "Ana", "GP", "Falta Justificada (FJ)", "Doença")],
+            (events[0].substituido, events[0].substituto, events[0].origem),
+            ("Nome 2", "Nome 1", "inferida"),
         )
 
-    def test_incomplete_refresh_preserves_snapshot(self):
-        roster = [RosterEntry(i, str(i), "GP", "", "") for i in range(230)]
-        with TemporaryDirectory() as directory:
-            data = Path(directory)
-            (data / "substituicoes.json").write_text("[]")
-            (data / "deputado").mkdir()
-            (data / "deputado/0.json").write_text(json.dumps({"total_reunioes": 2}))
-            with (
-                patch.object(main, "SITE_DATA", data),
-                patch.object(main, "fetch_alteracoes", return_value=[object()]),
-                patch.object(main, "fetch", return_value=""),
-                patch.object(main, "parse_session_roster", return_value=roster),
-                patch.object(
-                    main,
-                    "parse_attendance",
-                    return_value=[AttendanceEntry(1, "2026-01-21", "Presença (P)")],
-                ),
-            ):
-                before = main.data_snapshot()
-                with self.assertRaisesRegex(SystemExit, "Presenças incompletas"):
-                    main.main()
-                self.assertEqual(main.data_snapshot(), before)
+    def test_no_guessing(self):
+        day = "2026-12-20"
+        people = [
+            member(1, (day, "Suspenso(Eleito)")),
+            member(2, (day, "Efetivo Temporário")),
+        ]
+        events, pending = infer_changes(people, "2026-11-26")
+        self.assertEqual(events[0].motivo, "Suspensão")
+        self.assertFalse(pending)
+        for group in [people[:1], people + [member(3, (day, "Efetivo Temporário"))]]:
+            events, pending = infer_changes(group, "2026-11-26")
+            self.assertFalse(events)
+            self.assertEqual(len(pending), 1)

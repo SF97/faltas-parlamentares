@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import pendentes from "../data/substituicoes-pendentes.json";
 import meta from "../data/meta.json";
 ---
 
@@ -9,13 +10,14 @@ import meta from "../data/meta.json";
 
 	<h2>Fonte dos dados</h2>
 	<p>
-		Os dados vêm das páginas oficiais <em>Presenças às Reuniões Plenárias</em> publicadas pelo Parlamento (uma por deputado, em
-		<code>parlamento.pt/DeputadoGP/Paginas/PresencasReunioesPlenarias.aspx?BID=&lt;id&gt;</code>). A lista de deputados ativos
-		é obtida a partir da página de detalhe de uma reunião recente da {meta.legislatura} Legislatura.
+		As presenças e os motivos das faltas vêm do ficheiro <em>Composição dos Órgãos</em> dos
+		<a href="https://www.parlamento.pt/Cidadania/Paginas/DAComposicaoOrgaos.aspx">dados abertos do Parlamento</a>.
+		O ranking acompanha os {meta.deputados} deputados da reunião de referência n.º {meta.roster_session_bid}
+		(identificador do Parlamento) da {meta.legislatura} Legislatura. Quem participou apenas noutras reuniões fica fora do ranking.
 	</p>
 
 	<h2>Classificação de cada reunião</h2>
-	<p>O próprio Parlamento classifica a participação de cada deputado em cada reunião plenária numa de sete categorias:</p>
+	<p>Agrupamos os códigos do Parlamento em sete categorias. PR corresponde a P, ME e MP a AMP, FJ, QVJ e FAJ a FJ, QV a FQV e FA a F. FI e PNO mantêm a sigla original.</p>
 	<ul>
 		<li><span class="badge P">P</span> <strong>Presença</strong> — o deputado esteve presente.</li>
 		<li><span class="badge FJ">FJ</span> <strong>Falta Justificada</strong> — o deputado não esteve presente mas apresentou justificação aceite (motivos legais previstos no Estatuto dos Deputados).</li>
@@ -56,7 +58,7 @@ import meta from "../data/meta.json";
 		indicados nos dados.
 	</p>
 
-	<h2>Substituições e efetivos temporariamente substituídos</h2>
+	<h2 id="substituicoes">Substituições e efetivos temporariamente substituídos</h2>
 	<p>
 		Quando um deputado efetivo se ausenta por período prolongado (licença, candidatura a outro cargo, função no Governo, etc.),
 		um deputado suplente ocupa o seu lugar. As reuniões desse período ficam registadas na página do suplente, não do efetivo.
@@ -68,6 +70,15 @@ import meta from "../data/meta.json";
 		com 73 reuniões em vez de 74, é porque, durante uma breve suspensão do mandato em Junho de 2025, o seu substituto Flávio
 		Martins cobriu uma plenária; esse dia é contado na página do substituto, não nesta.
 	</p>
+
+	<p>
+		As 96 substituições até 26 de novembro de 2026 reproduzem o
+		<a href="https://www.parlamento.pt/DeputadoGP/Paginas/AlteracoesComposicaoPlenario.aspx">histórico do Parlamento</a>.
+		Para as datas seguintes, assinalamos como «Inferida» cada substituição em que os mandatos indicam
+		uma única saída e uma única entrada compatíveis na mesma data, círculo, grupo parlamentar e motivo.
+		Os casos por esclarecer ficam fora da lista de substituições e não alteram a contagem das presenças.
+	</p>
+	{pendentes.length > 0 && <p>Alterações à composição por confirmar: {pendentes.length}.</p>}
 
 	<h2>Limitações</h2>
 	<ul>

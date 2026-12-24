@@ -6,11 +6,11 @@ Site público, em português europeu, que acompanha as ausências dos deputados 
 
 [![Quem falta mais ao plenário?](site/public/og.png)](https://faltasparlamentares.sergioferreira.net)
 
-Os dados vêm das páginas oficiais de [presenças em reuniões plenárias](https://www.parlamento.pt/DeputadoGP/Paginas/reunioesplenarias.aspx) publicadas pelo Parlamento (uma por deputado), complementadas pelo [portal de dados abertos](https://www.parlamento.pt/Cidadania/paginas/dadosabertos.aspx) para metadados. Não há comentário editorial nem interpretação política — só os números, organizados de forma legível.
+As presenças e os motivos das faltas vêm dos [dados abertos do Parlamento](https://www.parlamento.pt/Cidadania/Paginas/DAComposicaoOrgaos.aspx), no ficheiro JSON de composição dos órgãos da XVII Legislatura.
 
 ## Estrutura
 
-- `ingest/` — pipeline em Python (3.15, [pnpm](https://pnpm.io), httpx) que faz scraping das páginas "Presenças às Reuniões Plenárias" e escreve JSON para `site/src/data/`.
+- `ingest/` — pipeline em Python (3.15, [pnpm](https://pnpm.io), httpx) que descarrega o ficheiro de composição dos órgãos e escreve JSON para `site/src/data/`.
 - `site/` — site estático em [Astro](https://astro.build), gerado a partir dos JSON do `ingest/`.
 - `.github/workflows/update.yml` — cron diário (06:00 UTC) que corre o `ingest` e faz commit e push dos dados se mudaram. O push desencadeia o build e a publicação no Cloudflare Pages através da integração com o GitHub.
 
@@ -67,7 +67,7 @@ O workflow **Update Python lockfile** corre automaticamente nos PRs do Dependabo
 
 ## Classificação das ausências
 
-Cada reunião plenária é classificada pelo Parlamento numa de sete categorias, todas usadas no site:
+O site agrupa os códigos de presença do Parlamento em sete categorias.
 
 | Código | Significado |
 |--------|-------------|
@@ -95,4 +95,10 @@ Ver [`/metodologia`](https://faltasparlamentares.sergioferreira.net/metodologia)
 
 Se o Parlamento devolver HTTP 403, o ingest termina sem repetir o pedido nem publicar dados parciais. Para verificar a fonte num ambiente com acesso, executar `pnpm ingest:refresh`, rever `git diff --stat -- site/src/data` e executar `pnpm build`. Uma redução no número de reuniões de um deputado pode corresponder a uma correção da fonte e exige revisão.
 
-O workflow **Update data** na branch `main` aceita a variável de repositório `INGEST_RUNNER` com a etiqueta de um runner autorizado com acesso à fonte. Num repositório público, usar um grupo isolado de runners efémeros com acesso restrito a este workflow em `main`. Os PRs continuam a usar runners alojados pelo GitHub. Sem a variável, mantém-se `ubuntu-26.04`.
+Se o endereço do ficheiro mudar, consultar o catálogo acima e atualizar `DATA_URL` em `ingest/ingest/fetch.py`. Confirmar a legislatura e comparar o resultado com os dados anteriores.
+
+### Substituições
+
+O histórico de 96 substituições em `ingest/ingest/historico.json` é independente dos ficheiros gerados. Após 26 de novembro de 2026, o ingest cruza as transições de mandato por data, círculo, grupo e motivo. O campo `origem` distingue os registos do Parlamento (`parlamento`) dos pares deduzidos (`inferida`).
+
+Quando faltam elementos ou há vários candidatos, o workflow emite um aviso e guarda os grupos em `site/src/data/substituicoes-pendentes.json`. Conferir os nomes e as datas no Diário da Assembleia da República antes de publicar uma relação. Não editar diretamente os ficheiros gerados.
