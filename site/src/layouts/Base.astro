@@ -51,6 +51,9 @@ const dataChangedAt = formatPT(DATA_UPDATED_AT);
 			</div>
 		</header>
 		<main class="wrap">
+			<p id="data-warning" data-checked-at={DATA_CHECKED_AT} hidden>
+				Os dados podem estar desatualizados. Última verificação: {checkedAt}.
+			</p>
 			<slot />
 		</main>
 		<footer class="site-footer">
@@ -91,6 +94,12 @@ const dataChangedAt = formatPT(DATA_UPDATED_AT);
 			.site-header nav a { color: var(--fg-muted); }
 			.site-header nav a:hover { color: var(--fg); }
 			main { padding: 2rem 0 3rem; min-height: 60vh; }
+			#data-warning {
+				margin: 0 0 1.5rem;
+				padding: .75rem 1rem;
+				border-left: .25rem solid var(--accent);
+				background: var(--bg-panel);
+			}
 			h1 { font-size: 1.6rem; margin: 0 0 .5rem; }
 			h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
 			p { margin: .5rem 0; }
@@ -156,5 +165,11 @@ const dataChangedAt = formatPT(DATA_UPDATED_AT);
 
 <script>
 	import { initSortableTables } from "../scripts/sortable";
+	const warning = document.querySelector<HTMLElement>("#data-warning");
+	if (warning) {
+		const lastCheck = Date.parse(warning.dataset.checkedAt ?? "");
+		const twoDays = 48 * 60 * 60 * 1000;
+		warning.hidden = Number.isFinite(lastCheck) && Date.now() - lastCheck < twoDays;
+	}
 	initSortableTables();
 </script>
