@@ -5,6 +5,20 @@
   "nome": "Hugo Carneiro",
   "sessoes": [
     {
+      "data": "2026-12-18",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "AMP",
+      "estado_label": "Ausência em Missão Parlamentar (AMP)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
+    {
       "data": "2026-12-16",
       "estado": "AMP",
       "estado_label": "Ausência em Missão Parlamentar (AMP)",
@@ -993,10 +1007,10 @@
     }
   ],
   "totais": {
-    "AMP": 13,
+    "AMP": 15,
     "FJ": 4,
     "P": 122,
     "PNO": 2
   },
-  "total_reunioes": 141
+  "total_reunioes": 143
 }

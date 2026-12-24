@@ -5,6 +5,20 @@
   "nome": "Sandra Pereira",
   "sessoes": [
     {
+      "data": "2026-12-18",
+      "estado": "FQV",
+      "estado_label": "Falta ao Quórum de Votação",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
+    {
       "data": "2026-12-16",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -996,8 +1010,9 @@
     "AMP": 7,
     "F": 1,
     "FJ": 15,
-    "P": 115,
+    "FQV": 1,
+    "P": 116,
     "PNO": 3
   },
-  "total_reunioes": 141
+  "total_reunioes": 143
 }
