@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import os
+import sys
 import time
 from pathlib import Path
 
@@ -42,8 +43,25 @@ def fetch(url: str, *, cache: bool = True) -> str:
             text = r.text
             cached.write_text(text, encoding="utf-8")
             return text
-        except httpx.HTTPError:
+        except httpx.HTTPError as error:
+            delay = min(30, 2**attempt)
+            if isinstance(error, httpx.HTTPStatusError):
+                response = error.response
+                if response.status_code == 403:
+                    print(
+                        f"Acesso recusado pelo Parlamento (403): {url}. "
+                        "Verifique o acesso a partir do ambiente de execução.",
+                        file=sys.stderr,
+                    )
+                if response.status_code not in {408, 429, 500, 502, 503, 504}:
+                    raise
+                retry_after = response.headers.get("Retry-After")
+                if retry_after:
+                    if not retry_after.isdecimal() or int(retry_after) > 120:
+                        raise
+                    delay = max(delay, int(retry_after))
             if attempt == attempts - 1:
                 raise
-            time.sleep(min(30, 2**attempt))
+            print(f"{url}: {error}. Nova tentativa em {delay} s.", file=sys.stderr)
+            time.sleep(delay)
     raise RuntimeError("unreachable")

@@ -18,7 +18,8 @@ concurrency:
 jobs:
   validate:
     name: Ingest sem cache
-    runs-on: ubuntu-26.04
+    # Parliament repeatedly returned HTTP 403 to the Ubuntu runners.
+    runs-on: macos-15
     timeout-minutes: 60
 
     steps:

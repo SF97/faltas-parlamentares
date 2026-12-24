@@ -16,7 +16,8 @@ jobs:
   update-data:
     permissions:
       contents: write
-    runs-on: ubuntu-26.04
+    # Parliament repeatedly returned HTTP 403 to the Ubuntu runners.
+    runs-on: macos-15
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

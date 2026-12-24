@@ -82,23 +82,15 @@ def main() -> int:
             "alteracoes sanity check failed: got 0 events. "
             "Parliament's HTML may have changed."
         )
-    (SITE_DATA / "substituicoes.json").write_text(
-        json.dumps(
-            [asdict(a) for a in alteracoes],
-            ensure_ascii=False,
-            indent=2,
-            sort_keys=True,
-        ),
-        encoding="utf-8",
-    )
-
     print(f"roster: fetching session {ROSTER_SESSION_BID}…", file=sys.stderr)
     roster_rows = parse_session_roster(fetch(detalhe_url(ROSTER_SESSION_BID)))
     print(f"roster: {len(roster_rows)} deputies", file=sys.stderr)
-    if len(roster_rows) < 200:
+    if len({row.bid for row in roster_rows}) != len(roster_rows):
+        raise SystemExit("BID repetido na lista de deputados.")
+    if len(roster_rows) < max(200, previous_meta.get("deputados", 0)):
         raise SystemExit(
             f"roster sanity check failed: got {len(roster_rows)} deputies "
-            f"(expected ≥200). Parliament's HTML may have changed."
+            f"(expected at least the previous roster size or 200). Parliament's HTML may have changed."
         )
 
     attendances: dict[int, list] = {}
@@ -107,7 +99,16 @@ def main() -> int:
             f"[{i}/{len(roster_rows)}] attendance {r.name} (BID={r.bid})",
             file=sys.stderr,
         )
-        attendances[r.bid] = parse_attendance(fetch(presencas_url(r.bid)))
+        entries = parse_attendance(fetch(presencas_url(r.bid)))
+        previous = previous_data.get(f"deputado/{r.bid}.json", {})
+        if not entries or len(entries) < previous.get("total_reunioes", 0):
+            raise SystemExit(f"Presenças incompletas para o deputado {r.bid}.")
+        if len({e.session_bid for e in entries}) != len(entries):
+            raise SystemExit(f"Reuniões repetidas para o deputado {r.bid}.")
+        for entry in entries:
+            if entry.status not in STATUS_CODES:
+                raise SystemExit(f"Estado desconhecido para {r.bid}: {entry.status!r}")
+        attendances[r.bid] = entries
 
     session_bids = sorted(
         {e.session_bid for entries in attendances.values() for e in entries}
@@ -117,7 +118,19 @@ def main() -> int:
     for j, sbid in enumerate(session_bids, 1):
         print(f"[{j}/{len(session_bids)}] session {sbid}", file=sys.stderr)
         rows = parse_session_roster(fetch(detalhe_url(sbid)))
+        if not rows:
+            raise SystemExit(f"Lista de presenças vazia na reunião {sbid}.")
         motivos[sbid] = {row.bid: row.motivo for row in rows if row.motivo}
+
+    (SITE_DATA / "substituicoes.json").write_text(
+        json.dumps(
+            [asdict(a) for a in alteracoes],
+            ensure_ascii=False,
+            indent=2,
+            sort_keys=True,
+        ),
+        encoding="utf-8",
+    )
 
     summary: list[dict] = []
     for r in sorted(roster_rows, key=lambda x: x.name):
