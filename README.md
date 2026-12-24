@@ -27,6 +27,7 @@ pnpm lint:actions             # verifica GitHub Actions e os scripts shell
 pnpm ingest                   # corre o ingest com a cache HTTP local
 pnpm ingest:refresh           # corre o ingest sem a cache HTTP
 pnpm ingest:sync              # instala as dependências do ingest, incluindo o Ruff
+pnpm ingest:test              # testa o ingest sem consultar a rede
 pnpm ingest:lint              # verifica e valida a formatação do Python
 pnpm ingest:lint:fix          # corrige e formata o Python
 pnpm ingest:format            # formata o Python

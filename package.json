@@ -11,6 +11,7 @@
     "ingest": "pnpm install --filter faltas-parlamentares-ingest --fail-if-no-match --prod --frozen-lockfile && pnpm --dir ingest exec python -m ingest.main",
     "ingest:refresh": "FALTAS_NO_CACHE=1 pnpm ingest",
     "ingest:sync": "pnpm install --filter faltas-parlamentares-ingest --fail-if-no-match --frozen-lockfile",
+    "ingest:test": "pnpm --dir ingest exec python -m unittest discover -s tests",
     "ingest:lint": "pnpm --dir ingest exec ruff check . && pnpm ingest:format:check",
     "ingest:lint:fix": "pnpm --dir ingest exec ruff check --fix . && pnpm ingest:format",
     "ingest:format": "pnpm --dir ingest exec ruff format .",

@@ -20,6 +20,7 @@ pnpm install --frozen-lockfile
 pnpm lint
 pnpm lint:actions
 pnpm ingest:sync
+pnpm ingest:test
 pnpm ingest
 pnpm ingest:refresh
 pnpm ingest:lint
@@ -37,7 +38,7 @@ Root `pnpm lint` installs development dependencies before checking workflows, in
 
 The ingest commands explicitly install production-only Python dependencies. CI disables pnpm's automatic install before scripts so the filtered install controls which dependencies are installed. `pnpm ingest` uses the local HTTP cache and `pnpm ingest:refresh` bypasses it. Both run `python -m ingest.main` from `ingest/` via pnpm.
 
-There is no test suite. Python uses Ruff, the site uses Oxlint for JavaScript, TypeScript, and Astro frontmatter, and GitHub Actions uses arbitre with the correctness profile and ShellCheck. Oxlint does not lint Astro template markup.
+Run the Python unittest suite with `pnpm ingest:test` after installing the ingest dependencies. Python uses Ruff, the site uses Oxlint for JavaScript, TypeScript, and Astro frontmatter, and GitHub Actions uses arbitre with the correctness profile and ShellCheck. Oxlint does not lint Astro template markup.
 
 ## Architecture notes
 

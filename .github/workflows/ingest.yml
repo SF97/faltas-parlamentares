@@ -55,6 +55,14 @@ jobs:
         with:
           install: false
 
+      - name: Testar o ingest
+        if: steps.changes.outputs.refresh == 'true'
+        env:
+          PNPM_CONFIG_VERIFY_DEPS_BEFORE_RUN: 'false'
+        run: |
+          pnpm ingest:sync
+          pnpm ingest:test
+
       - name: Atualizar dados sem cache HTTP
         if: steps.changes.outputs.refresh == 'true'
         env:
