@@ -33,11 +33,11 @@ pnpm --dir site lint:fix
 pnpm preview
 ```
 
-Root `pnpm lint` installs development dependencies before checking workflows, ingest, and site. For standalone lint commands, install the corresponding dependencies first. The root dev dependencies pin act, jactionlint, and ShellCheck. Use `pnpm ingest:sync` to install Ruff, and `pnpm install --filter @faltas-parlamentares/site --frozen-lockfile` for a site-only install.
+Root `pnpm lint` installs development dependencies before checking workflows, ingest, and site. For standalone lint commands, install the corresponding dependencies first. The root dev dependencies pin act, arbitre, and ShellCheck. Use `pnpm ingest:sync` to install Ruff, and `pnpm install --filter @faltas-parlamentares/site --frozen-lockfile` for a site-only install.
 
 The ingest commands explicitly install production-only Python dependencies. CI disables pnpm's automatic install before scripts so the filtered install controls which dependencies are installed. `pnpm ingest` uses the local HTTP cache and `pnpm ingest:refresh` bypasses it. Both run `python -m ingest.main` from `ingest/` via pnpm.
 
-There is no test suite. Python uses Ruff, the site uses Oxlint for JavaScript, TypeScript, and Astro frontmatter, and GitHub Actions uses jactionlint with the correctness profile and ShellCheck. Oxlint does not lint Astro template markup.
+There is no test suite. Python uses Ruff, the site uses Oxlint for JavaScript, TypeScript, and Astro frontmatter, and GitHub Actions uses arbitre with the correctness profile and ShellCheck. Oxlint does not lint Astro template markup.
 
 ## Architecture notes
 

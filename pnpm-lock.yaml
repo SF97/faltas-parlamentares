@@ -191,9 +191,9 @@ importers:
       act:
         specifier: aqua:nektos/act@0.2.99
         version: aqua:nektos/act@0.2.99
-      jactionlint:
-        specifier: aqua:jdx/jactionlint@2.7.2
-        version: aqua:jdx/jactionlint@2.7.2
+      arbitre:
+        specifier: aqua:jdx/arbitre@3.1.0
+        version: aqua:jdx/arbitre@3.1.0
       node:
         specifier: runtime:^26.15.1
         version: runtime:26.15.1
@@ -1071,6 +1071,79 @@ packages:
     resolution: {integrity: sha512-KMReFUr0B4t+D+OBkjR3KYqvocp2XaSzO55UcB6mgQMd3KbcE+mWTyvVV7D/zsdEbNnV6acZUutkiHQXvTr1Rw==}
     engines: {node: '>= 8'}
 
+  arbitre@aqua:jdx/arbitre@3.1.0:
+    resolution:
+      type: variations
+      variants:
+        - resolution:
+            archive: tarball
+            bin:
+              arbitre: arbitre
+            integrity: sha256-FY/GI2baNM80YeK2BspkAmxiu8HIWy5Ll9MaZO2aE+k=
+            type: binary
+            url: https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_amd64.tar.gz
+          targets:
+            - cpu: x64
+              os: linux
+            - cpu: x64
+              os: linux
+              libc: musl
+        - resolution:
+            archive: tarball
+            bin:
+              arbitre: arbitre
+            integrity: sha256-4K2qSRxAWR5iIMJ8MFEkvPnd6NDI39kmSWWpLnuJMVY=
+            type: binary
+            url: https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_arm64.tar.gz
+          targets:
+            - cpu: arm64
+              os: linux
+            - cpu: arm64
+              os: linux
+              libc: musl
+        - resolution:
+            archive: tarball
+            bin:
+              arbitre: arbitre
+            integrity: sha256-V3osdL4dsLUFHgJHKaTBPtJQLuuc1sPnA8X21Xuoz8w=
+            type: binary
+            url: https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_amd64.tar.gz
+          targets:
+            - cpu: x64
+              os: darwin
+        - resolution:
+            archive: tarball
+            bin:
+              arbitre: arbitre
+            integrity: sha256-kwRZ2Y4wBsXR2zdYlxl18IDS5JYAQVpIyFbZXwI/UuQ=
+            type: binary
+            url: https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_arm64.tar.gz
+          targets:
+            - cpu: arm64
+              os: darwin
+        - resolution:
+            archive: zip
+            bin:
+              arbitre: arbitre.exe
+            integrity: sha256-kNdGLEA0Kv8SxCBaOIpACqkevtqJaAG5mt6HnbvY8vo=
+            type: binary
+            url: https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_amd64.zip
+          targets:
+            - cpu: x64
+              os: win32
+        - resolution:
+            archive: zip
+            bin:
+              arbitre: arbitre.exe
+            integrity: sha256-7sWwvMh40/gqGTekLdzKy7D9QVhVwxzTOyg7NH+WyQ8=
+            type: binary
+            url: https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_arm64.zip
+          targets:
+            - cpu: arm64
+              os: win32
+    version: 3.1.0
+    hasBin: true
+
   aria-query@5.3.2:
     resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==}
     engines: {node: '>= 0.4'}
@@ -1289,79 +1362,6 @@ packages:
   is-plain-obj@4.1.0:
     resolution: {integrity: sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==}
     engines: {node: '>=12'}
-
-  jactionlint@aqua:jdx/jactionlint@2.7.2:
-    resolution:
-      type: variations
-      variants:
-        - resolution:
-            archive: tarball
-            bin:
-              jactionlint: jactionlint
-            integrity: sha256-a1o3YhEm81/yMvHwX+GWfnN+VDZfHnbdV6YBbfHdVfo=
-            type: binary
-            url: https://github.com/jdx/arbitre/releases/download/v2.7.2/jactionlint_2.7.2_linux_amd64.tar.gz
-          targets:
-            - cpu: x64
-              os: linux
-            - cpu: x64
-              os: linux
-              libc: musl
-        - resolution:
-            archive: tarball
-            bin:
-              jactionlint: jactionlint
-            integrity: sha256-8Soh4c7gnDmet0vk+UnARu/opGYq+HLi75XkMmEerw8=
-            type: binary
-            url: https://github.com/jdx/arbitre/releases/download/v2.7.2/jactionlint_2.7.2_linux_arm64.tar.gz
-          targets:
-            - cpu: arm64
-              os: linux
-            - cpu: arm64
-              os: linux
-              libc: musl
-        - resolution:
-            archive: tarball
-            bin:
-              jactionlint: jactionlint
-            integrity: sha256-LpBSmGiCzbc4yCg1rVWuH5YAme/IxFXYu2WealNWV0I=
-            type: binary
-            url: https://github.com/jdx/arbitre/releases/download/v2.7.2/jactionlint_2.7.2_darwin_amd64.tar.gz
-          targets:
-            - cpu: x64
-              os: darwin
-        - resolution:
-            archive: tarball
-            bin:
-              jactionlint: jactionlint
-            integrity: sha256-97w95oVYgG1FWphrRTpcigAYEyAZmv+B4YiLK63bbwg=
-            type: binary
-            url: https://github.com/jdx/arbitre/releases/download/v2.7.2/jactionlint_2.7.2_darwin_arm64.tar.gz
-          targets:
-            - cpu: arm64
-              os: darwin
-        - resolution:
-            archive: zip
-            bin:
-              jactionlint: jactionlint.exe
-            integrity: sha256-FXZT/Ymz4A3RR7/lvWaNn5rfdxBqcbZt9Bzdy7EKE+w=
-            type: binary
-            url: https://github.com/jdx/arbitre/releases/download/v2.7.2/jactionlint_2.7.2_windows_amd64.zip
-          targets:
-            - cpu: x64
-              os: win32
-        - resolution:
-            archive: zip
-            bin:
-              jactionlint: jactionlint.exe
-            integrity: sha256-mSZuPHtFnzHaL2Sm0jXNBJ5wzpvzz7Q4Vg7BjP87sEY=
-            type: binary
-            url: https://github.com/jdx/arbitre/releases/download/v2.7.2/jactionlint_2.7.2_windows_arm64.zip
-          targets:
-            - cpu: arm64
-              os: win32
-    version: 2.7.2
-    hasBin: true
 
   jsonc-parser@3.3.1:
     resolution: {integrity: sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==}
@@ -2658,6 +2658,8 @@ snapshots:
       normalize-path: 3.0.0
       picomatch: 2.3.2
 
+  arbitre@aqua:jdx/arbitre@3.1.0: {}
+
   aria-query@5.3.2: {}
 
   astro@7.5.2(@types/node@26.6.12)(yaml@2.9.1):
@@ -2930,8 +2932,6 @@ snapshots:
   is-docker@4.0.0: {}
 
   is-plain-obj@4.1.0: {}
-
-  jactionlint@aqua:jdx/jactionlint@2.7.2: {}
 
   jsonc-parser@3.3.1: {}
 

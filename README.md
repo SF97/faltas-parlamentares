@@ -37,7 +37,7 @@ pnpm preview                  # pré-visualiza o site gerado
 
 Para trabalhar apenas no site, usar `pnpm install --filter @faltas-parlamentares/site --frozen-lockfile`. Os comandos `pnpm --dir site lint` e `pnpm --dir site lint:fix` executam o Oxlint no site.
 
-Os comandos `pnpm ingest` e `pnpm ingest:refresh` incluem uma instalação limitada às dependências Python de execução. No GitHub Actions, a instalação automática antes dos scripts fica desativada para respeitar esse filtro. Para voltar a usar os comandos individuais do Ruff depois de correr o ingest, executar `pnpm ingest:sync`. O lint agregado instala as ferramentas de desenvolvimento e usa o perfil `correctness` do jactionlint com o ShellCheck para validar os blocos `run:` dos workflows.
+Os comandos `pnpm ingest` e `pnpm ingest:refresh` incluem uma instalação limitada às dependências Python de execução. No GitHub Actions, a instalação automática antes dos scripts fica desativada para respeitar esse filtro. Para voltar a usar os comandos individuais do Ruff depois de correr o ingest, executar `pnpm ingest:sync`. O lint agregado instala as ferramentas de desenvolvimento e usa o perfil `correctness` do arbitre com o ShellCheck para validar os blocos `run:` dos workflows.
 
 Para validar os workflows localmente com Docker e `act` num Mac ARM64, instalar primeiro as dependências do workspace.
 
