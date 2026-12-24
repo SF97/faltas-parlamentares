@@ -47,7 +47,7 @@ pnpm exec act push --no-cache-server -W .github/workflows/lint.yml -P ubuntu-26.
 pnpm exec act workflow_dispatch --no-cache-server -W .github/workflows/ingest.yml -P ubuntu-26.04=catthehacker/ubuntu:act-24.04 --container-architecture linux/arm64
 ```
 
-O runner local usa Ubuntu 24.04 e o GitHub Actions usa Ubuntu 26.04. O workflow de atualização só faz commit e push em execuções no GitHub na branch `main`. Num host x64, usar `linux/amd64`.
+O runner local usa Ubuntu 24.04 e o GitHub Actions usa Ubuntu 26.04 por predefinição. O workflow de atualização só faz commit e push em execuções no GitHub na branch `main`. Num host x64, usar `linux/amd64`.
 
 Os JSON gerados pelo `ingest` são commitados para o repositório — o site não corre o ingest no build.
 
@@ -90,3 +90,9 @@ Ver [`/metodologia`](https://faltasparlamentares.sergioferreira.net/metodologia)
 ## Licença
 
 [MIT](LICENSE). Os dados são públicos e da responsabilidade do Parlamento.
+
+### Recuperação após uma recusa de acesso
+
+Se o Parlamento devolver HTTP 403, o ingest termina sem repetir o pedido nem publicar dados parciais. Para verificar a fonte num ambiente com acesso, executar `pnpm ingest:refresh`, rever `git diff --stat -- site/src/data` e executar `pnpm build`. Uma redução no número de reuniões de um deputado pode corresponder a uma correção da fonte e exige revisão.
+
+O workflow **Update data** na branch `main` aceita a variável de repositório `INGEST_RUNNER` com a etiqueta de um runner autorizado com acesso à fonte. Num repositório público, usar um grupo isolado de runners efémeros com acesso restrito a este workflow em `main`. Os PRs continuam a usar runners alojados pelo GitHub. Sem a variável, mantém-se `ubuntu-26.04`.
