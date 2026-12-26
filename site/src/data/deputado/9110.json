@@ -5,18 +5,34 @@
       "contraparte": "Ana Catarina Peixoto",
       "data": "2026-10-26",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Ana Catarina Peixoto",
       "data": "2026-11-26",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],
   "gp": "PSD",
   "nome": "Leandro Ferreira Luís",
   "sessoes": [
+    {
+      "data": "2026-12-18",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
     {
       "data": "2026-12-16",
       "estado": "P",
@@ -777,7 +793,7 @@
   "totais": {
     "AMP": 1,
     "FJ": 5,
-    "P": 102
+    "P": 104
   },
-  "total_reunioes": 108
+  "total_reunioes": 110
 }

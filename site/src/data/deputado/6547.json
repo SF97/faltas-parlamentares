@@ -5,18 +5,34 @@
       "contraparte": "Luísa Vaz",
       "data": "2025-06-12",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Luísa Vaz",
       "data": "2025-06-13",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],
   "gp": "CH",
   "nome": "Cristina Rodrigues",
   "sessoes": [
+    {
+      "data": "2026-12-18",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
     {
       "data": "2026-12-16",
       "estado": "P",
@@ -1007,7 +1023,7 @@
   ],
   "totais": {
     "FJ": 12,
-    "P": 129
+    "P": 131
   },
-  "total_reunioes": 141
+  "total_reunioes": 143
 }

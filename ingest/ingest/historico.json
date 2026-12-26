@@ -1,0 +1,770 @@
+[
+  {
+    "circulo": "Braga",
+    "data": "2026-11-26",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Ana Catarina Peixoto",
+    "substituto": "Leandro Ferreira Luís"
+  },
+  {
+    "circulo": "Braga",
+    "data": "2026-10-26",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Leandro Ferreira Luís",
+    "substituto": "Ana Catarina Peixoto"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-10-01",
+    "gp": "BE",
+    "motivo": "Termo da suspensão",
+    "substituido": "Andreia Galvão",
+    "substituto": "Fabian Figueiredo"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-09-30",
+    "gp": "PS",
+    "motivo": "Termo da suspensão",
+    "substituido": "Maria Begonha",
+    "substituto": "Miguel Matos"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-09-01",
+    "gp": "BE",
+    "motivo": "Suspensão",
+    "substituido": "Fabian Figueiredo",
+    "substituto": "Andreia Galvão"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-08-26",
+    "gp": "PS",
+    "motivo": "Suspensão",
+    "substituido": "Miguel Matos",
+    "substituto": "Maria Begonha"
+  },
+  {
+    "circulo": "Braga",
+    "data": "2026-06-02",
+    "gp": "PS",
+    "motivo": "Termo da suspensão",
+    "substituido": "Isabel Costa",
+    "substituto": "Hernâni Loureiro"
+  },
+  {
+    "circulo": "Braga",
+    "data": "2026-05-03",
+    "gp": "PS",
+    "motivo": "Suspensão",
+    "substituido": "Hernâni Loureiro",
+    "substituto": "Isabel Costa"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2026-04-22",
+    "gp": "PS",
+    "motivo": "Termo da suspensão",
+    "substituido": "Lia Ferreira",
+    "substituto": "Pedro Nuno Santos"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-04-11",
+    "gp": "L",
+    "motivo": "Termo da suspensão",
+    "substituido": "Tomás Pereira",
+    "substituto": "Isabel Mendes Lopes"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2026-03-28",
+    "gp": "IL",
+    "motivo": "Termo da suspensão",
+    "substituido": "Marta Patrícia Silva",
+    "substituto": "Miguel Rangel"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-03-12",
+    "gp": "L",
+    "motivo": "Suspensão",
+    "substituido": "Isabel Mendes Lopes",
+    "substituto": "Tomás Pereira"
+  },
+  {
+    "circulo": "Faro",
+    "data": "2026-03-02",
+    "gp": "PS",
+    "motivo": "Suspensão",
+    "substituido": "Jorge Botelho",
+    "substituto": "Vítor Guerreiro"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2026-02-26",
+    "gp": "IL",
+    "motivo": "Suspensão",
+    "substituido": "Miguel Rangel",
+    "substituto": "Marta Patrícia Silva"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2026-02-26",
+    "gp": "IL",
+    "motivo": "Termo da suspensão",
+    "substituido": "João Alves Ambrósio",
+    "substituto": "Miguel Rangel"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2026-02-20",
+    "gp": "IL",
+    "motivo": "Termo da suspensão",
+    "substituido": "Marta Patrícia Silva",
+    "substituto": "Carlos Guimarães Pinto"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-02-09",
+    "gp": "CH",
+    "motivo": "Termo da suspensão",
+    "substituido": "Luís Gonçalves Pereira",
+    "substituto": "André Ventura"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2026-01-27",
+    "gp": "IL",
+    "motivo": "Suspensão",
+    "substituido": "Miguel Rangel",
+    "substituto": "João Alves Ambrósio"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2026-01-21",
+    "gp": "IL",
+    "motivo": "Suspensão",
+    "substituido": "Carlos Guimarães Pinto",
+    "substituto": "Marta Patrícia Silva"
+  },
+  {
+    "circulo": "Braga",
+    "data": "2026-01-13",
+    "gp": "PS",
+    "motivo": "Suspensão",
+    "substituido": "Pedro Sousa",
+    "substituto": "Hernâni Loureiro"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2026-01-13",
+    "gp": "CH",
+    "motivo": "Termo da suspensão",
+    "substituido": "Darlene Costa",
+    "substituto": "Pedro dos Santos Frazão"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2026-01-12",
+    "gp": "CH",
+    "motivo": "Suspensão",
+    "substituido": "Pedro dos Santos Frazão",
+    "substituto": "Darlene Costa"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-01-01",
+    "gp": "BE",
+    "motivo": "Cessação",
+    "substituido": "Mariana Mortágua",
+    "substituto": "Fabian Figueiredo"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2026-01-01",
+    "gp": "CH",
+    "motivo": "Suspensão",
+    "substituido": "André Ventura",
+    "substituto": "Luís Gonçalves Pereira"
+  },
+  {
+    "circulo": "Beja",
+    "data": "2025-11-03",
+    "gp": "CH",
+    "motivo": "Cessação",
+    "substituido": "Rui Cristina",
+    "substituto": "António Carneiro"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-11-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Carlos Reis",
+    "substituto": "Liliana Fidalgo"
+  },
+  {
+    "circulo": "Madeira",
+    "data": "2025-11-02",
+    "gp": "PS",
+    "motivo": "Termo da suspensão",
+    "substituido": "Sofia Canha",
+    "substituto": "Emanuel Câmara"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-11-01",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Andreia Bernardo",
+    "substituto": "Carlos Reis"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-10-24",
+    "gp": "PS",
+    "motivo": "Suspensão",
+    "substituido": "Pedro Nuno Santos",
+    "substituto": "Lia Ferreira"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-10-23",
+    "gp": "BE",
+    "motivo": "Termo da suspensão",
+    "substituido": "Andreia Galvão",
+    "substituto": "Mariana Mortágua"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-09-22",
+    "gp": "BE",
+    "motivo": "Suspensão",
+    "substituido": "Mariana Mortágua",
+    "substituto": "Andreia Galvão"
+  },
+  {
+    "circulo": "Leiria",
+    "data": "2025-09-22",
+    "gp": "CH",
+    "motivo": "Cessação",
+    "substituido": "Gabriel Mithá Ribeiro",
+    "substituto": "Rui Fernandes"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-13",
+    "gp": "CH",
+    "motivo": "Termo da suspensão",
+    "substituido": "Luísa Vaz",
+    "substituto": "Cristina Rodrigues"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-12",
+    "gp": "CH",
+    "motivo": "Suspensão",
+    "substituido": "Cristina Rodrigues",
+    "substituto": "Luísa Vaz"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Silvério Regalado",
+    "substituto": "Firmino Ferreira"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Salvador Malheiro",
+    "substituto": "Helga Correia"
+  },
+  {
+    "circulo": "Viseu",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Rui Ladeira Pereira",
+    "substituto": "Isabel Fernandes"
+  },
+  {
+    "circulo": "Castelo Branco",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Cessação",
+    "substituido": "Pedro Reis",
+    "substituto": "Leonor Cipriano"
+  },
+  {
+    "circulo": "Coimbra",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Pedro Machado",
+    "substituto": "Joana Seabra"
+  },
+  {
+    "circulo": "Setúbal",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Paulo Simões Ribeiro",
+    "substituto": "Paulo Edson Cunha"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "João Vale e Azevedo",
+    "substituto": "Francisco José Martins"
+  },
+  {
+    "circulo": "Santarém",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "João Moura",
+    "substituto": "Ricardo Carlos"
+  },
+  {
+    "circulo": "Viana do Castelo",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "João Manuel Esteves",
+    "substituto": "José Lago Gonçalves"
+  },
+  {
+    "circulo": "Viseu",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Inês Domingos",
+    "substituto": "Bruno Faria"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Emídio Sousa",
+    "substituto": "Carolina Marques"
+  },
+  {
+    "circulo": "Braga",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Clara Marques Mendes",
+    "substituto": "Sónia Margarida Fernandes"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Ana Isabel Xavier",
+    "substituto": "Andreia Bernardo"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-06",
+    "gp": "CDS-PP",
+    "motivo": "Suspensão",
+    "substituido": "Álvaro Castello-Branco",
+    "substituto": "João Pinho de Almeida"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Alexandre Homem Cristo",
+    "substituto": "Paulo Lopes Marcelo"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-06",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Alberto Santos",
+    "substituto": "Alberto Fonseca"
+  },
+  {
+    "circulo": "Braga",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Sónia Margarida Fernandes",
+    "substituto": "Clara Marques Mendes"
+  },
+  {
+    "circulo": "Santarém",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Ricardo Carlos",
+    "substituto": "João Moura"
+  },
+  {
+    "circulo": "Setúbal",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Paulo Edson Cunha",
+    "substituto": "Paulo Simões Ribeiro"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-05",
+    "gp": "CDS-PP",
+    "motivo": "Suspensão",
+    "substituido": "Nuno Melo",
+    "substituto": "Álvaro Castello-Branco"
+  },
+  {
+    "circulo": "Castelo Branco",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Leonor Cipriano",
+    "substituto": "Pedro Reis"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-05",
+    "gp": "CDS-PP",
+    "motivo": "Termo da suspensão",
+    "substituido": "João Pinho de Almeida",
+    "substituto": "Nuno Melo"
+  },
+  {
+    "circulo": "Coimbra",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Joana Seabra",
+    "substituto": "Pedro Machado"
+  },
+  {
+    "circulo": "Viseu",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Isabel Fernandes",
+    "substituto": "António Leitão Amaro"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Francisco José Martins",
+    "substituto": "Ana Isabel Xavier"
+  },
+  {
+    "circulo": "Fora da Europa",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Flávio Martins",
+    "substituto": "José Cesário"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Firmino Ferreira",
+    "substituto": "Silvério Regalado"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Carolina Marques",
+    "substituto": "Emídio Sousa"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Carlos Reis",
+    "substituto": "Alexandre Homem Cristo"
+  },
+  {
+    "circulo": "Viseu",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Bruno Faria",
+    "substituto": "Inês Domingos"
+  },
+  {
+    "circulo": "Viseu",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "António Leitão Amaro",
+    "substituto": "Rui Ladeira Pereira"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Andreia Bernardo",
+    "substituto": "Cristina Vaz Tomé"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-05",
+    "gp": "PSD",
+    "motivo": "Termo da suspensão",
+    "substituido": "Alberto Fonseca",
+    "substituto": "Alberto Santos"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Silvério Regalado",
+    "substituto": "Firmino Ferreira"
+  },
+  {
+    "circulo": "Coimbra",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Rita Alarcão Júdice",
+    "substituto": "Martim Syder"
+  },
+  {
+    "circulo": "Castelo Branco",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Pedro Reis",
+    "substituto": "Leonor Cipriano"
+  },
+  {
+    "circulo": "Coimbra",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Pedro Machado",
+    "substituto": "Joana Seabra"
+  },
+  {
+    "circulo": "Setúbal",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Paulo Simões Ribeiro",
+    "substituto": "Paulo Edson Cunha"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Paulo Castro Rangel",
+    "substituto": "Gonçalo Dinis Capitão"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-03",
+    "gp": "CDS-PP",
+    "motivo": "Suspensão",
+    "substituido": "Nuno Melo",
+    "substituto": "João Pinho de Almeida"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Miguel Pinto Luz",
+    "substituto": "Eva Brás Pinho"
+  },
+  {
+    "circulo": "Faro",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Maria da Graça Carvalho",
+    "substituto": "Miguel Santos"
+  },
+  {
+    "circulo": "Leiria",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Margarida Balseiro Lopes",
+    "substituto": "Célia Freire"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Luís Montenegro",
+    "substituto": "Paulo Cavaleiro"
+  },
+  {
+    "circulo": "Europa",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "José Manuel Fernandes",
+    "substituto": "Carlos Alberto Gonçalves"
+  },
+  {
+    "circulo": "Fora da Europa",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "José Cesário",
+    "substituto": "Flávio Martins"
+  },
+  {
+    "circulo": "Santarém",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "João Moura",
+    "substituto": "Ricardo Carlos"
+  },
+  {
+    "circulo": "Faro",
+    "data": "2025-06-03",
+    "gp": "PS",
+    "motivo": "Suspensão",
+    "substituido": "Jamila Madeira",
+    "substituto": "Luís Graça"
+  },
+  {
+    "circulo": "Viseu",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Inês Domingos",
+    "substituto": "Bruno Faria"
+  },
+  {
+    "circulo": "Açores",
+    "data": "2025-06-03",
+    "gp": "CH",
+    "motivo": "Cessação",
+    "substituido": "Francisco Lima",
+    "substituto": "Ana Martins"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-03",
+    "gp": "PS",
+    "motivo": "Cessação",
+    "substituido": "Fernando Araújo",
+    "substituto": "Sofia Andrade"
+  },
+  {
+    "circulo": "Santarém",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Fernando Alexandre",
+    "substituto": "Inês Barroso"
+  },
+  {
+    "circulo": "Aveiro",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Emídio Sousa",
+    "substituto": "Carolina Marques"
+  },
+  {
+    "circulo": "Madeira",
+    "data": "2025-06-03",
+    "gp": "PS",
+    "motivo": "Suspensão",
+    "substituido": "Emanuel Câmara",
+    "substituto": "Sofia Canha"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Cristina Vaz Tomé",
+    "substituto": "Andreia Bernardo"
+  },
+  {
+    "circulo": "Braga",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Clara Marques Mendes",
+    "substituto": "Sónia Margarida Fernandes"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Carlos Abreu Amorim",
+    "substituto": "Ana Isabel Ferreira"
+  },
+  {
+    "circulo": "Viseu",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "António Leitão Amaro",
+    "substituto": "Isabel Fernandes"
+  },
+  {
+    "circulo": "Vila Real",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Ana Paula Martins",
+    "substituto": "Ana Silveira"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Ana Isabel Xavier",
+    "substituto": "Carlos Reis"
+  },
+  {
+    "circulo": "Lisboa",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Alexandre Homem Cristo",
+    "substituto": "Francisco José Martins"
+  },
+  {
+    "circulo": "Porto",
+    "data": "2025-06-03",
+    "gp": "PSD",
+    "motivo": "Suspensão",
+    "substituido": "Alberto Santos",
+    "substituto": "Alberto Fonseca"
+  }
+]

@@ -5,6 +5,20 @@
   "nome": "Paulo Raimundo",
   "sessoes": [
     {
+      "data": "2026-12-18",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
+    {
       "data": "2026-12-16",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -996,7 +1010,7 @@
     "F": 1,
     "FI": 1,
     "FJ": 10,
-    "P": 129
+    "P": 131
   },
-  "total_reunioes": 141
+  "total_reunioes": 143
 }

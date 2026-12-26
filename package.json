@@ -7,10 +7,11 @@
     "build": "pnpm --filter @faltas-parlamentares/site build",
     "preview": "pnpm --filter @faltas-parlamentares/site preview",
     "lint": "pnpm install --dev --frozen-lockfile && pnpm lint:actions && pnpm ingest:lint && pnpm --filter @faltas-parlamentares/site lint",
-    "lint:actions": "jactionlint --profile correctness",
+    "lint:actions": "arbitre --profile correctness",
     "ingest": "pnpm install --filter faltas-parlamentares-ingest --fail-if-no-match --prod --frozen-lockfile && pnpm --dir ingest exec python -m ingest.main",
     "ingest:refresh": "FALTAS_NO_CACHE=1 pnpm ingest",
     "ingest:sync": "pnpm install --filter faltas-parlamentares-ingest --fail-if-no-match --frozen-lockfile",
+    "ingest:test": "pnpm --dir ingest exec python -m unittest discover -s tests",
     "ingest:lint": "pnpm --dir ingest exec ruff check . && pnpm ingest:format:check",
     "ingest:lint:fix": "pnpm --dir ingest exec ruff check --fix . && pnpm ingest:format",
     "ingest:format": "pnpm --dir ingest exec ruff format .",
@@ -18,7 +19,7 @@
   },
   "devDependencies": {
     "act": "aqua:nektos/act@0.2.99",
-    "jactionlint": "aqua:jdx/jactionlint@2.7.2",
+    "arbitre": "aqua:jdx/arbitre@3.1.0",
     "shellcheck": "aqua:koalaman/shellcheck@0.12.0"
   },
   "devEngines": {

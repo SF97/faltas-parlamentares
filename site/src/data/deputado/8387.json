@@ -5,12 +5,14 @@
       "contraparte": "Pedro Nuno Santos",
       "data": "2025-10-24",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     },
     {
       "contraparte": "Pedro Nuno Santos",
       "data": "2026-04-22",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     }
   ],

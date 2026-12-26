@@ -5,6 +5,20 @@
   "nome": "Manuel Magno",
   "sessoes": [
     {
+      "data": "2026-12-18",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Parlamentar",
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Parlamentar",
+      "reuniao_bid": 387561
+    },
+    {
       "data": "2026-12-16",
       "estado": "FJ",
       "estado_label": "Falta Justificada (FJ)",
@@ -13,16 +27,16 @@
     },
     {
       "data": "2026-12-11",
-      "estado": "F",
-      "estado_label": "Falta",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387374
     },
     {
       "data": "2026-12-10",
-      "estado": "FQV",
-      "estado_label": "Falta ao Quórum de Votação",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387559
     },
     {
@@ -994,10 +1008,8 @@
   ],
   "totais": {
     "AMP": 10,
-    "F": 1,
-    "FJ": 42,
-    "FQV": 1,
+    "FJ": 46,
     "P": 87
   },
-  "total_reunioes": 141
+  "total_reunioes": 143
 }

@@ -5,18 +5,34 @@
       "contraparte": "Sofia Canha",
       "data": "2025-06-03",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Sofia Canha",
       "data": "2025-11-02",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],
   "gp": "PS",
   "nome": "Emanuel Câmara",
   "sessoes": [
+    {
+      "data": "2026-12-18",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
     {
       "data": "2026-12-16",
       "estado": "P",
@@ -818,7 +834,7 @@
   ],
   "totais": {
     "FJ": 4,
-    "P": 110
+    "P": 112
   },
-  "total_reunioes": 114
+  "total_reunioes": 116
 }

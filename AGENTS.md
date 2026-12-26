@@ -6,7 +6,7 @@ This file provides guidance to coding agents when working with code in this repo
 
 Static PT-PT site that ranks Assembleia da República MPs of the **XVII Legislatura** by plenary absences. Two halves:
 
-- `ingest/` — Python 3.15 + pnpm + httpx. Scrapes parlamento.pt HTML and writes JSON files into `site/src/data/`.
+- `ingest/` — Python 3.15 + pnpm + httpx. Downloads the official XVII open-data JSON and writes JSON files into `site/src/data/`.
 - `site/` — Astro 7 static site that consumes those JSON files at build time. Cloudflare Pages builds and deploys from GitHub after `.github/workflows/update.yml` refreshes and pushes the data (daily at 06:00 UTC).
 
 The ingest output is *committed* to the repo by the cron job; the site rebuilds from those committed JSONs.
@@ -20,6 +20,7 @@ pnpm install --frozen-lockfile
 pnpm lint
 pnpm lint:actions
 pnpm ingest:sync
+pnpm ingest:test
 pnpm ingest
 pnpm ingest:refresh
 pnpm ingest:lint
@@ -33,24 +34,15 @@ pnpm --dir site lint:fix
 pnpm preview
 ```
 
-Root `pnpm lint` installs development dependencies before checking workflows, ingest, and site. For standalone lint commands, install the corresponding dependencies first. The root dev dependencies pin act, jactionlint, and ShellCheck. Use `pnpm ingest:sync` to install Ruff, and `pnpm install --filter @faltas-parlamentares/site --frozen-lockfile` for a site-only install.
+Root `pnpm lint` installs development dependencies before checking workflows, ingest, and site. For standalone lint commands, install the corresponding dependencies first. The root dev dependencies pin act, arbitre, and ShellCheck. Use `pnpm ingest:sync` to install Ruff, and `pnpm install --filter @faltas-parlamentares/site --frozen-lockfile` for a site-only install.
 
 The ingest commands explicitly install production-only Python dependencies. CI disables pnpm's automatic install before scripts so the filtered install controls which dependencies are installed. `pnpm ingest` uses the local HTTP cache and `pnpm ingest:refresh` bypasses it. Both run `python -m ingest.main` from `ingest/` via pnpm.
 
-There is no test suite. Python uses Ruff, the site uses Oxlint for JavaScript, TypeScript, and Astro frontmatter, and GitHub Actions uses jactionlint with the correctness profile and ShellCheck. Oxlint does not lint Astro template markup.
+Run the Python unittest suite with `pnpm ingest:test` after installing the ingest dependencies. Python uses Ruff, the site uses Oxlint for JavaScript, TypeScript, and Astro frontmatter, and GitHub Actions uses arbitre with the correctness profile and ShellCheck. Oxlint does not lint Astro template markup.
 
 ## Architecture notes
 
-**Data flow.** `ingest/ingest/main.py` is the only entry point. It:
-1. Fetches the substitutions page (`AlteracoesComposicaoPlenario.aspx`) → `site/src/data/substituicoes.json`.
-2. Fetches one "session roster" page (`ROSTER_SESSION_BID = 376274` — chosen because it has all 230+ deputados present) to get the full list of MPs and their BIDs. There's a sanity check that aborts if fewer than 200 deputies parse — the parlamento.pt HTML has changed if this trips.
-3. For each MP, fetches `PresencasReunioesPlenarias.aspx?BID={bid}` to get their attendance list.
-4. For each unique session BID across all attendances, fetches the session roster again to learn the per-MP `motivo` (justification text) for that session.
-5. Writes per-deputy detail (`site/src/data/deputado/{bid}.json`), summary (`deputados.json`), and `meta.json`.
-
-**Parsing is regex over raw HTML** (`parse.py`, `alteracoes.py`). No DOM library — the regexes target specific ASP.NET span IDs (`lblPresenca`, `lblMotivo`, `lblData`, `lblSubstituicao`, etc.). When parlamento.pt changes markup, these are the things to fix.
-
-**Status codes** (`parse.py:STATUS_CODES`) are the canonical short codes used everywhere downstream: `P`, `FJ`, `FI`, `AMP`, `FQV`, `PNO`. The Portuguese long-form labels are the keys.
+**Data flow.** `ingest/ingest/main.py` downloads the XVII composition JSON once. `parse.py` maps the reference meeting (376274) to DepCadId via unique parliamentary names, normalizes attendance codes and validates previously published meetings. `alteracoes.py` preserves the 96 historical events in `historico.json` and infers later pairs from mandate changes. Unresolved groups go to `substituicoes-pendentes.json` for review. Keep the 230-member reference roster and do not merge substitutes with the deputies they replace.
 
 **HTTP fetch** (`fetch.py`) caches all responses under `ingest/.cache/http/` keyed by sha256(url). Set `FALTAS_NO_CACHE=1` to bypass — CI always does this.
 

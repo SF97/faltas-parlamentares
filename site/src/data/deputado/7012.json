@@ -5,12 +5,14 @@
       "contraparte": "Isabel Mendes Lopes",
       "data": "2026-03-12",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     },
     {
       "contraparte": "Isabel Mendes Lopes",
       "data": "2026-04-11",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     }
   ],

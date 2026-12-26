@@ -5,30 +5,48 @@
       "contraparte": "João Alves Ambrósio",
       "data": "2026-01-27",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Marta Patrícia Silva",
       "data": "2026-02-26",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "João Alves Ambrósio",
       "data": "2026-02-26",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     },
     {
       "contraparte": "Marta Patrícia Silva",
       "data": "2026-03-28",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],
   "gp": "IL",
   "nome": "Miguel Rangel",
   "sessoes": [
+    {
+      "data": "2026-12-18",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
     {
       "data": "2026-12-16",
       "estado": "P",
@@ -867,7 +885,7 @@
     "F": 1,
     "FJ": 10,
     "FQV": 1,
-    "P": 107
+    "P": 109
   },
-  "total_reunioes": 119
+  "total_reunioes": 121
 }

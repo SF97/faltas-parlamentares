@@ -5,6 +5,20 @@
   "nome": "José Dias Fernandes",
   "sessoes": [
     {
+      "data": "2026-12-18",
+      "estado": "FQV",
+      "estado_label": "Falta ao Quórum de Votação",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "F",
+      "estado_label": "Falta",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
+    {
       "data": "2026-12-16",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -993,9 +1007,10 @@
     }
   ],
   "totais": {
-    "F": 1,
+    "F": 2,
     "FJ": 19,
+    "FQV": 1,
     "P": 121
   },
-  "total_reunioes": 141
+  "total_reunioes": 143
 }

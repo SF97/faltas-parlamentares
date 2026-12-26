@@ -5,24 +5,41 @@
       "contraparte": "Mariana Mortágua",
       "data": "2026-01-01",
       "motivo": "Cessação",
+      "origem": "parlamento",
       "tipo": "entrada"
     },
     {
       "contraparte": "Andreia Galvão",
       "data": "2026-09-01",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "saida"
     },
     {
       "contraparte": "Andreia Galvão",
       "data": "2026-10-01",
       "motivo": "Termo da suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],
   "gp": "BE",
   "nome": "Fabian Figueiredo",
   "sessoes": [
+    {
+      "data": "2026-12-18",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
     {
       "data": "2026-12-16",
       "estado": "P",
@@ -662,7 +679,7 @@
     }
   ],
   "totais": {
-    "P": 91
+    "P": 93
   },
-  "total_reunioes": 91
+  "total_reunioes": 93
 }

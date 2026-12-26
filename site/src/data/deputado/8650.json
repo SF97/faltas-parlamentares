@@ -5,12 +5,27 @@
       "contraparte": "Rita Alarcão Júdice",
       "data": "2025-06-03",
       "motivo": "Suspensão",
+      "origem": "parlamento",
       "tipo": "entrada"
     }
   ],
   "gp": "PSD",
   "nome": "Martim Syder",
   "sessoes": [
+    {
+      "data": "2026-12-18",
+      "estado": "FQV",
+      "estado_label": "Falta ao Quórum de Votação",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
     {
       "data": "2026-12-16",
       "estado": "P",
@@ -1002,7 +1017,8 @@
   "totais": {
     "AMP": 6,
     "FJ": 7,
-    "P": 128
+    "FQV": 1,
+    "P": 129
   },
-  "total_reunioes": 141
+  "total_reunioes": 143
 }

@@ -5,6 +5,20 @@
   "nome": "André Pinotes Batista",
   "sessoes": [
     {
+      "data": "2026-12-18",
+      "estado": "P",
+      "estado_label": "Presença (P)",
+      "motivo": null,
+      "reuniao_bid": 387562
+    },
+    {
+      "data": "2026-12-17",
+      "estado": "F",
+      "estado_label": "Falta",
+      "motivo": null,
+      "reuniao_bid": 387561
+    },
+    {
       "data": "2026-12-16",
       "estado": "P",
       "estado_label": "Presença (P)",
@@ -994,9 +1008,9 @@
   ],
   "totais": {
     "AMP": 10,
-    "F": 2,
+    "F": 3,
     "FJ": 23,
-    "P": 106
+    "P": 107
   },
-  "total_reunioes": 141
+  "total_reunioes": 143
 }
