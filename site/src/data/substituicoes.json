@@ -1,5 +1,14 @@
 [
   {
+    "circulo": "Lisboa",
+    "data": "2026-12-24",
+    "gp": "PS",
+    "motivo": "Suspensão",
+    "origem": "inferida",
+    "substituido": "Miguel Matos",
+    "substituto": "Hugo Santos Mendes"
+  },
+  {
     "circulo": "Braga",
     "data": "2026-11-26",
     "gp": "PSD",

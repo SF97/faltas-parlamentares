@@ -14,6 +14,13 @@
       "motivo": "Termo da suspensão",
       "origem": "parlamento",
       "tipo": "entrada"
+    },
+    {
+      "contraparte": "Hugo Santos Mendes",
+      "data": "2026-12-24",
+      "motivo": "Suspensão",
+      "origem": "inferida",
+      "tipo": "saida"
     }
   ],
   "gp": "PS",

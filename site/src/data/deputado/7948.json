@@ -27,9 +27,9 @@
     },
     {
       "data": "2026-12-11",
-      "estado": "F",
-      "estado_label": "Falta",
-      "motivo": null,
+      "estado": "FJ",
+      "estado_label": "Falta Justificada (FJ)",
+      "motivo": "Trabalho Político",
       "reuniao_bid": 387374
     },
     {
@@ -1008,8 +1008,7 @@
   ],
   "totais": {
     "AMP": 7,
-    "F": 1,
-    "FJ": 8,
+    "FJ": 9,
     "P": 127
   },
   "total_reunioes": 143
